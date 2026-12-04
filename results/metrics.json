@@ -1,0 +1,69 @@
+{
+  "dt_s": 0.05,
+  "wheelbase_m": 2.7,
+  "steering_limit_deg": 27.0,
+  "scenarios": {
+    "nominal": {
+      "amplitude": 2.5,
+      "frequency": 0.11,
+      "speed": 5.0,
+      "duration": 20,
+      "offset": -1.5,
+      "samples": 401,
+      "min_reference_radius_m": 33.057851239669425,
+      "controllers": {
+        "Pure Pursuit": {
+          "mean_abs_error_m": 0.0796087241009139,
+          "rmse_m": 0.2545028834552489,
+          "max_abs_error_m": 1.4463390195403298,
+          "worst_at_s": 0.0,
+          "steer_total_variation_deg": 68.24257332296199,
+          "steer_rate_p95_deg_s": 7.1990009716517385,
+          "steer_saturation_fraction": 0.0,
+          "last_projection_m": 102.5831298555812
+        },
+        "Stanley": {
+          "mean_abs_error_m": 0.1484534735510728,
+          "rmse_m": 0.316153583755985,
+          "max_abs_error_m": 1.4463390195403298,
+          "worst_at_s": 0.0,
+          "steer_total_variation_deg": 59.31622320236055,
+          "steer_rate_p95_deg_s": 4.663907172488338,
+          "steer_saturation_fraction": 0.0,
+          "last_projection_m": 102.86476881115404
+        }
+      }
+    },
+    "tight_fast": {
+      "amplitude": 5.0,
+      "frequency": 0.23,
+      "speed": 10.0,
+      "duration": 20,
+      "offset": -1.5,
+      "samples": 401,
+      "min_reference_radius_m": 3.7807183364839316,
+      "controllers": {
+        "Pure Pursuit": {
+          "mean_abs_error_m": 0.47217903254926064,
+          "rmse_m": 0.5029710049494849,
+          "max_abs_error_m": 0.9870227811900708,
+          "worst_at_s": 0.0,
+          "steer_total_variation_deg": 636.9415901054568,
+          "steer_rate_p95_deg_s": 52.579705526043504,
+          "steer_saturation_fraction": 0.05236907730673317,
+          "last_projection_m": 207.93415929973634
+        },
+        "Stanley": {
+          "mean_abs_error_m": 0.2664706406246626,
+          "rmse_m": 0.32258300936117507,
+          "max_abs_error_m": 0.9870227811900708,
+          "worst_at_s": 0.0,
+          "steer_total_variation_deg": 643.1402029324324,
+          "steer_rate_p95_deg_s": 71.06791613610676,
+          "steer_saturation_fraction": 0.2543640897755611,
+          "last_projection_m": 209.43403794698054
+        }
+      }
+    }
+  }
+}
