@@ -1,0 +1,155 @@
+{
+  "protocol": {
+    "controller": "Pure Pursuit",
+    "path": {
+      "amplitude_m": 3.6,
+      "frequency_rad_per_m": 0.2
+    },
+    "constant_and_initial_speed_m_s": 7.5,
+    "speed_limit_m_s": 9.0,
+    "reference_lateral_acceleration_m_s2": 2.5,
+    "acceleration_limit_m_s2": 1.8,
+    "deceleration_limit_m_s2": 3.0,
+    "steering_delays_s": [
+      0,
+      0.2,
+      0.4
+    ],
+    "evaluation_arc_m": [
+      8,
+      72
+    ],
+    "spatial_step_m": 0.1,
+    "start_offset_m": -0.75
+  },
+  "wheelbase_m": 2.7,
+  "steer_limit_deg": 27.0,
+  "dt_s": 0.05,
+  "minimum_reference_radius_m": 6.944444444444442,
+  "vehicle_minimum_radius_m": 5.299048364863907,
+  "scenarios": {
+    "speed-plan-0ms": {
+      "steering_delay_s": 0,
+      "modes": {
+        "Constant speed": {
+          "rmse_m": 0.20517330315696777,
+          "absolute_error_p95_m": 0.27562151493960074,
+          "steer_variation_deg": 135.6720486522808,
+          "steer_rate_p95_deg_s": 21.64147128308618,
+          "steer_saturation_fraction": 0.0,
+          "steering_reversals": 3,
+          "entry_time_s": 1.1044052111178997,
+          "exit_time_s": 9.611992339372836,
+          "backward_progress_steps": 0,
+          "transit_time_s": 8.507587128254936,
+          "speed_min_m_s": 7.5,
+          "speed_max_m_s": 7.5,
+          "accel_max_m_s2": 0.0,
+          "decel_max_m_s2": 0.0,
+          "peak_reference_lateral_demand_m_s2": 8.099744774307856,
+          "reference_lateral_target_exceedance_fraction": 0.62402496099844
+        },
+        "Curvature plan": {
+          "rmse_m": 0.14210450145710635,
+          "absolute_error_p95_m": 0.18002990440308161,
+          "steer_variation_deg": 143.14432209138968,
+          "steer_rate_p95_deg_s": 16.786561720805544,
+          "steer_saturation_fraction": 0.0,
+          "steering_reversals": 3,
+          "entry_time_s": 1.39365739552974,
+          "exit_time_s": 13.203028603456175,
+          "backward_progress_steps": 0,
+          "transit_time_s": 11.809371207926436,
+          "speed_min_m_s": 4.167431884527236,
+          "speed_max_m_s": 7.135200316569197,
+          "accel_max_m_s2": 1.7920383852399446,
+          "decel_max_m_s2": 3.000000000000007,
+          "peak_reference_lateral_demand_m_s2": 2.552938364198537,
+          "reference_lateral_target_exceedance_fraction": 0.29017160686427457
+        }
+      }
+    },
+    "speed-plan-200ms": {
+      "steering_delay_s": 0.2,
+      "modes": {
+        "Constant speed": {
+          "rmse_m": 0.11268773395019804,
+          "absolute_error_p95_m": 0.2271913948935046,
+          "steer_variation_deg": 159.08884031589108,
+          "steer_rate_p95_deg_s": 30.52244248023837,
+          "steer_saturation_fraction": 0.0,
+          "steering_reversals": 3,
+          "entry_time_s": 1.1257257261055498,
+          "exit_time_s": 9.734065489141178,
+          "backward_progress_steps": 0,
+          "transit_time_s": 8.608339763035628,
+          "speed_min_m_s": 7.5,
+          "speed_max_m_s": 7.5,
+          "accel_max_m_s2": 0.0,
+          "decel_max_m_s2": 0.0,
+          "peak_reference_lateral_demand_m_s2": 8.099744774307856,
+          "reference_lateral_target_exceedance_fraction": 0.62402496099844
+        },
+        "Curvature plan": {
+          "rmse_m": 0.05029761836559412,
+          "absolute_error_p95_m": 0.0924612808795151,
+          "steer_variation_deg": 152.9380334997934,
+          "steer_rate_p95_deg_s": 17.4052772695048,
+          "steer_saturation_fraction": 0.0,
+          "steering_reversals": 3,
+          "entry_time_s": 1.418396227757589,
+          "exit_time_s": 13.325002825019967,
+          "backward_progress_steps": 0,
+          "transit_time_s": 11.906606597262378,
+          "speed_min_m_s": 4.167101790497862,
+          "speed_max_m_s": 7.137696039807895,
+          "accel_max_m_s2": 1.7893276880822029,
+          "decel_max_m_s2": 3.000000000000007,
+          "peak_reference_lateral_demand_m_s2": 2.525529465042235,
+          "reference_lateral_target_exceedance_fraction": 0.28549141965678626
+        }
+      }
+    },
+    "speed-plan-400ms": {
+      "steering_delay_s": 0.4,
+      "modes": {
+        "Constant speed": {
+          "rmse_m": 1.538685573419157,
+          "absolute_error_p95_m": 3.3144855417192236,
+          "steer_variation_deg": 337.4684824185375,
+          "steer_rate_p95_deg_s": 108.7753591400598,
+          "steer_saturation_fraction": 0.4891246571705718,
+          "steering_reversals": 6,
+          "entry_time_s": 1.153379758421954,
+          "exit_time_s": 11.082310536866508,
+          "backward_progress_steps": 0,
+          "transit_time_s": 9.928930778444554,
+          "speed_min_m_s": 7.5,
+          "speed_max_m_s": 7.5,
+          "accel_max_m_s2": 0.0,
+          "decel_max_m_s2": 0.0,
+          "peak_reference_lateral_demand_m_s2": 8.099744774307856,
+          "reference_lateral_target_exceedance_fraction": 0.62402496099844
+        },
+        "Curvature plan": {
+          "rmse_m": 0.9840657903113481,
+          "absolute_error_p95_m": 1.736585665599646,
+          "steer_variation_deg": 390.8046815981787,
+          "steer_rate_p95_deg_s": 106.73791707121786,
+          "steer_saturation_fraction": 0.46389760435962274,
+          "steering_reversals": 7,
+          "entry_time_s": 1.4531519841515592,
+          "exit_time_s": 14.584570651902323,
+          "backward_progress_steps": 0,
+          "transit_time_s": 13.131418667750765,
+          "speed_min_m_s": 4.167098874510157,
+          "speed_max_m_s": 7.137443584079099,
+          "accel_max_m_s2": 1.7999999999999972,
+          "decel_max_m_s2": 3.000000000000007,
+          "peak_reference_lateral_demand_m_s2": 2.518096333812773,
+          "reference_lateral_target_exceedance_fraction": 0.1918876755070203
+        }
+      }
+    }
+  }
+}

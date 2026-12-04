@@ -60,13 +60,19 @@ def reversals(steering, threshold):
     return count
 
 
-def measure(history, grid, excursion):
-    """Sample the first forward traversal of each reference-path station."""
+def forward_samples(history, grid):
     progress = history[:, 5]
     first_crossing = np.r_[True, progress[1:] > np.maximum.accumulate(progress[:-1])]
     forward = history[first_crossing]
     if not (forward[0, 5] <= grid[0] < grid[-1] <= forward[-1, 5]):
         raise RuntimeError(f'Trajectory did not cover the evaluation section: {forward[-1, 5]:.2f} m')
+    return forward
+
+
+def measure(history, grid, excursion):
+    """Sample the first forward traversal of each reference-path station."""
+    progress = history[:, 5]
+    forward = forward_samples(history, grid)
     arclength = forward[:, 5]
     error = np.interp(grid, arclength, forward[:, 3])
     steer = np.interp(grid, arclength, forward[:, 4])
@@ -124,13 +130,7 @@ def charts(output, scenarios, sampled, grid, delay_names):
     plt.close(fig)
 
 
-def main():
-    parser = ArgumentParser(description=__doc__)
-    parser.add_argument('--protocol', type=FilePath, default=FilePath('experiments/matrix.json'))
-    parser.add_argument('--output', type=FilePath, default=FilePath('results/matrix'))
-    args = parser.parse_args()
-    config = json.loads(args.protocol.read_text(encoding='utf-8'))
-    args.output.mkdir(parents=True, exist_ok=True)
+def build_matrix(config):
     start, end = config['evaluation_arc_m']
     grid = np.linspace(start, end, round((end - start) / config['spatial_step_m']) + 1)
     radius_limit = WHEELBASE / tan(STEER_LIMIT)
@@ -172,6 +172,17 @@ def main():
     delay_names = [add_case(study['speed'], study['curvature'], delay) for delay in study['seconds']]
     report = {'protocol': config, 'dt_s': DT, 'wheelbase_m': WHEELBASE, 'steering_limit_deg': degrees(STEER_LIMIT),
               'minimum_vehicle_radius_m': radius_limit, 'scenarios': scenarios}
+    return report, replay, labels, curves, grid, delay_names
+
+
+def main():
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument('--protocol', type=FilePath, default=FilePath('experiments/matrix.json'))
+    parser.add_argument('--output', type=FilePath, default=FilePath('results/matrix'))
+    args = parser.parse_args()
+    config = json.loads(args.protocol.read_text(encoding='utf-8'))
+    args.output.mkdir(parents=True, exist_ok=True)
+    report, replay, labels, curves, grid, delay_names = build_matrix(config)
     (args.output / 'metrics.json').write_text(json.dumps(report, indent=2) + '\n', encoding='utf-8')
     with (args.output / 'trajectory.csv').open('w', encoding='utf-8', newline='') as stream:
         writer = csv.writer(stream)
@@ -181,8 +192,8 @@ def main():
             for method, track in tracks.items():
                 writer.writerows((key, method, *row) for row in track.round(6))
     write_replay(replay, args.output / 'replay.html', labels)
-    charts(args.output, scenarios, curves, grid, delay_names)
-    print(f'Compared {len(scenarios)} cases on {len(grid)} shared reference stations.')
+    charts(args.output, report['scenarios'], curves, grid, delay_names)
+    print(f"Compared {len(report['scenarios'])} cases on {len(grid)} shared reference stations.")
 
 
 if __name__ == '__main__':

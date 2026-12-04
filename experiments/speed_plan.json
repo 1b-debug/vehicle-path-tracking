@@ -1,0 +1,13 @@
+{
+  "controller": "Pure Pursuit",
+  "path": {"amplitude_m": 3.6, "frequency_rad_per_m": 0.20},
+  "constant_and_initial_speed_m_s": 7.5,
+  "speed_limit_m_s": 9.0,
+  "reference_lateral_acceleration_m_s2": 2.5,
+  "acceleration_limit_m_s2": 1.8,
+  "deceleration_limit_m_s2": 3.0,
+  "steering_delays_s": [0, 0.20, 0.40],
+  "evaluation_arc_m": [8, 72],
+  "spatial_step_m": 0.1,
+  "start_offset_m": -0.75
+}

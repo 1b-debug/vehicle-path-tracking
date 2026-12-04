@@ -34,7 +34,6 @@ const seek = document.querySelector('#seek');
 const readout = document.querySelector('#readout');
 const canvas = document.querySelector('#track');
 const ctx = canvas.getContext('2d');
-const names = ['Pure Pursuit', 'Stanley'];
 const colors = ['#20679b', '#b34c33'];
 let timer = null;
 for (const [key, run] of Object.entries(data)) scenario.add(new Option(run.label, key));
@@ -63,23 +62,27 @@ function render() {
   ctx.fillRect(0, 0, canvas.width, canvas.height);
   trace(run.reference, '#596774', true);
   const lines = [];
-  names.forEach((name, group) => {
-    const rows = run.tracks[name];
-    const current = rows[index];
+  Object.entries(run.tracks).forEach(([name, rows], group) => {
+    const current = rows[Math.min(index, rows.length - 1)];
     trace(rows.slice(0, index + 1).map(row => row.slice(1, 3)), colors[group]);
     ctx.beginPath();
     ctx.fillStyle = colors[group];
     ctx.arc(...screen(current[1], current[2]), 5, 0, 2 * Math.PI);
     ctx.fill();
-    lines.push(`${name}    横向误差 ${current[3].toFixed(2)} m    转角 ${current[4].toFixed(1)}°`);
+    const speed = current.length > 5 ? `    速度 ${current[5].toFixed(2)} m/s` : '';
+    lines.push(`${name}    横向误差 ${current[3].toFixed(2)} m    转角 ${current[4].toFixed(1)}°${speed}`);
   });
-  readout.textContent = `${run.tracks[names[0]][index][0].toFixed(1)} s    灰色虚线为参考路径\n${lines.join('\n')}`;
+  readout.textContent = `${longestRun()[index][0].toFixed(1)} s    灰色虚线为参考路径\n${lines.join('\n')}`;
+}
+
+function longestRun() {
+  return Object.values(data[scenario.value].tracks).reduce((a, b) => a.length >= b.length ? a : b);
 }
 
 function reset() {
   stop();
   seek.value = 0;
-  seek.max = data[scenario.value].tracks[names[0]].length - 1;
+  seek.max = longestRun().length - 1;
   render();
 }
 scenario.addEventListener('change', reset);
@@ -89,7 +92,7 @@ play.addEventListener('click', () => {
   if (seek.value === seek.max) seek.value = 0;
   render();
   play.textContent = '暂停';
-  const rows = data[scenario.value].tracks[names[0]];
+  const rows = longestRun();
   if (rows.length < 2) { stop(); return; }
   timer = setInterval(() => {
     if (seek.value === seek.max) { stop(); return; }

@@ -84,18 +84,27 @@ def plot_comparison(runs, file):
     plt.close(fig)
 
 
-def write_replay(runs, output, labels=None):
+def replay_data(runs, labels=None, *, speed_column=None):
     data = {}
+    columns = [0, 1, 2, 3, 4] + ([] if speed_column is None else [speed_column])
     for name, (path, tracks) in runs.items():
         last_x = max(history[:, 1].max() for history in tracks.values())
         visible = path.xy[:, 0] <= last_x + 5
         data[name] = {
             'label': labels[name] if labels else {'nominal': '常规弯道', 'tight_fast': '高速急弯'}.get(name, name),
             'reference': path.xy[visible][::6].round(2).tolist(),
-            'tracks': {key: history[:, :5][::4].round(3).tolist() for key, history in tracks.items()},
+            'tracks': {key: history[::4, columns].round(3).tolist() for key, history in tracks.items()},
         }
+    return data
+
+
+def write_replay_data(data, output):
     template = FilePath(__file__).with_name('replay_template.html').read_text(encoding='utf-8')
     output.write_text(template.replace('__SIMULATION_DATA__', json.dumps(data, separators=(',', ':'))), encoding='utf-8')
+
+
+def write_replay(runs, output, labels=None):
+    write_replay_data(replay_data(runs, labels), output)
 
 
 def main():
