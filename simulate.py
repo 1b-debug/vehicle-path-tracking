@@ -11,7 +11,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import numpy as np
 
-from control import Path, Vehicle, pure_pursuit, stanley
+from control import Path, Vehicle, clip_steering, pure_pursuit, stanley
 
 
 DT = 0.05
@@ -36,7 +36,7 @@ def simulate(path, controller, scenario, steps):
         # Preserve full distance if the projection falls on a path endpoint.
         error = np.copysign(np.linalg.norm(rear - nearest), error)
         command = controller(car, path, v, WHEELBASE)
-        applied = np.clip(command, -STEER_LIMIT, STEER_LIMIT)
+        applied = clip_steering(command, STEER_LIMIT)
         history.append((index * DT, car.x, car.y, error, degrees(applied), along, abs(command) >= STEER_LIMIT))
         car = car.step(applied, v, WHEELBASE, DT)
     return np.asarray(history)
@@ -84,12 +84,13 @@ def plot_comparison(runs, file):
     plt.close(fig)
 
 
-def write_replay(runs, output):
+def write_replay(runs, output, labels=None):
     data = {}
     for name, (path, tracks) in runs.items():
         last_x = max(history[:, 1].max() for history in tracks.values())
         visible = path.xy[:, 0] <= last_x + 5
         data[name] = {
+            'label': labels[name] if labels else {'nominal': '常规弯道', 'tight_fast': '高速急弯'}.get(name, name),
             'reference': path.xy[visible][::6].round(2).tolist(),
             'tracks': {key: history[:, :5][::4].round(3).tolist() for key, history in tracks.items()},
         }

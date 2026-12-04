@@ -1,12 +1,66 @@
 # 车辆路径跟踪仿真
 
-实现运动学自行车模型，并在相同路径、车速和初始位姿下比较 Pure Pursuit 与 Stanley。比较用同一套后轴横向误差定义、0.05 s 更新周期和 ±27° 转角上限。
+实现运动学自行车模型，对比 Pure Pursuit 和 Stanley 在不同车速、参考曲率与转向延迟下的表现。两个控制器都从相同初始位姿出发，在同一条路径的 **8–72 m** 区段比较后轴横向误差和转角。更新周期为 0.05 s，转角上限为 ±27°。
+
+在 10 m/s 缓弯上，转向延迟从 0 增至 0.40 s 后，Pure Pursuit 的横向 RMSE 从 **0.143 m 升到 2.615 m**，Stanley 从 **0.281 m 升到 1.735 m**，两者的转角都在约 63% 的评测弧段上达到上限。该路径最小半径 33.06 m，车辆几何极限为 5.30 m，因此这组误差增长发生在几何可行的路径上。
+
+![不同转向延迟下的横向误差与实际转角](results/matrix/delay.svg)
+
+[交互回放 HTML](results/matrix/replay.html) · [运行命令](#复现) · [指标 JSON](results/matrix/metrics.json) · [逐步轨迹 CSV](results/matrix/trajectory.csv) · [固定配置](experiments/matrix.json)
+
+将 HTML 保存后用浏览器打开即可离线运行。可切换四种速度与曲率组合，以及同一高速缓弯的两种延迟工况。
+
+## 速度 × 曲率
+
+| 车速 | 路径 | 控制器 | 横向 RMSE（m） | 绝对误差 P95（m） | 转角总变化（°） | 转角饱和 |
+| --- | --- | --- | ---: | ---: | ---: | ---: |
+| 4 m/s | 缓弯 | Pure Pursuit | 0.040 | 0.062 | 24.2 | 0.0% |
+| 4 m/s | 缓弯 | Stanley | 0.159 | 0.391 | 20.0 | 0.0% |
+| 4 m/s | 急弯 | Pure Pursuit | 0.211 | 0.393 | 195.9 | 28.2% |
+| 4 m/s | 急弯 | Stanley | 0.345 | 0.637 | 196.9 | 31.4% |
+| 10 m/s | 缓弯 | Pure Pursuit | 0.143 | 0.301 | 23.3 | 0.0% |
+| 10 m/s | 缓弯 | Stanley | 0.281 | 0.745 | 20.9 | 0.0% |
+| 10 m/s | 急弯 | Pure Pursuit | 0.494 | 0.651 | 193.7 | 8.8% |
+| 10 m/s | 急弯 | Stanley | 0.357 | 0.794 | 197.4 | 30.4% |
+
+急弯参考线的最小半径是 **3.78 m**，小于轴距 2.7 m 与 ±27° 转角对应的 **5.30 m**。两种车速下都存在几何上无法精确跟随的弯段。高速急弯的 Stanley 有更低的 RMSE、更大的 P95 和更高的转角饱和比例，说明各指标反映的是不同的误差特征。 [四工况横向误差曲线](results/matrix/matrix.svg)
+
+## 转向延迟对照
+
+| 延迟 | Pure Pursuit RMSE | Stanley RMSE | Pure Pursuit 转角总变化 | Stanley 转角总变化 |
+| --- | ---: | ---: | ---: | ---: |
+| 0.00 s | 0.143 m | 0.281 m | 23.3° | 20.9° |
+| 0.20 s | 0.187 m | 0.241 m | 79.0° | 66.8° |
+| 0.40 s | 2.615 m | 1.735 m | 310.1° | 360.1° |
+
+延迟通过限幅后指令的 FIFO 实现，0.20 s 和 0.40 s 分别对应 4 和 8 个更新周期。0.20 s 时 Stanley 的 RMSE 在这条路径上略降，但实际转角总变化增至约 3.2 倍。按 0.5° 最小转向幅度计数，转角方向改变从 2 次增至 8 次。0.40 s 时出现较长的饱和区间，转角方向改变次数与总变化量应结合查看。
+
+误差和饱和比例用区段内 0.1 m 等间距的 641 个参考弧长点计算，转角总变化和变化率用对应时间区间内的原始步长序列计算。路径用 `y = A sin(kx)` 生成。车速恒定，车辆采用运动学模型，忽略轮胎侧滑。
+
+## 复现
+
+```bash
+python -m venv .venv
+# Windows PowerShell: .\.venv\Scripts\Activate.ps1
+# Linux / macOS: source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m unittest discover -s tests -v
+python run_matrix.py
+```
+
+## 复试追问
+
+1. 为什么在相同的参考弧长区间比较 4 m/s 与 10 m/s？若在相同时间窗统计，两辆车各经过哪个弯道区段？
+2. 怎样从车辆模型和 ±27° 上限推出 5.30 m？为什么降低车速仍无法精确贴合半径 3.78 m 的位置？
+3. 0.20 s 时 Stanley 的 RMSE 小幅改善，为何不等于控制更平稳？请用总转角、方向改变次数，以及 0.40 s 下的饱和段解释。
+
+## 首轮对照记录
 
 ![常规弯道与急弯的轨迹、横向误差和转角对照](results/comparison.svg)
 
 下载 [交互回放 HTML](results/replay.html) 后用浏览器打开，即可在两种工况间切换，暂停或拖动时间轴查看两个控制器的横向误差和转角。页面内嵌仿真数据，支持离线使用。
 
-## 复现
+### 首轮复现
 
 ```powershell
 python -m pip install -r requirements.txt
@@ -16,7 +70,7 @@ python simulate.py
 
 完整运行包含两种工况、每种 20 s 和 401 个时间点。参考线由 `y = A sin(kx)` 离散成线段。投影在各段上计算，Pure Pursuit 用弧长选取前方目标，Stanley 用前轴投影计算航向偏差与带符号的横向误差。轨迹和每一步控制量保存在 [trajectory.csv](results/trajectory.csv)，完整配置与汇总见 [metrics.json](results/metrics.json)。
 
-## 实测
+### 首轮实测
 
 | 工况 | 控制器 | 横向 RMSE | 转角总变化 | 转角变化率 P95 | 转角饱和比例 |
 | --- | --- | ---: | ---: | ---: | ---: |
@@ -35,7 +89,7 @@ python simulate.py
 
 [Pure Pursuit 技术报告](https://www.ri.cmu.edu/publications/implementation-of-the-pure-pursuit-path-tracking-algorithm/) · [Stanley 论文](https://robots.stanford.edu/papers/thrun.stanley05.pdf) · [PythonRobotics 说明](https://atsushisakai.github.io/PythonRobotics/modules/6_path_tracking/path_tracking.html)
 
-## 面试追问
+### 首轮面试追问
 
 1. `Path.project` 为什么对线段参数做截断？相比直接找最近的离散点，它如何影响误差曲线？
 2. Pure Pursuit 的目标点为什么用弧长选，转角公式为什么用车辆到目标的直线距离？

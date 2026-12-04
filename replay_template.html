@@ -18,7 +18,7 @@ output { display: block; white-space: pre-line; line-height: 1.6; font-variant-n
 <h1>车辆路径跟踪回放</h1>
 <section class="paper">
 <div class="controls">
-<label>工况 <select id="scenario"><option value="nominal">常规弯道</option><option value="tight_fast">高速急弯</option></select></label>
+<label>工况 <select id="scenario"></select></label>
 <button type="button" id="play">播放</button>
 <input id="seek" type="range" min="0" value="0" aria-label="时间进度">
 </div>
@@ -37,6 +37,7 @@ const ctx = canvas.getContext('2d');
 const names = ['Pure Pursuit', 'Stanley'];
 const colors = ['#20679b', '#b34c33'];
 let timer = null;
+for (const [key, run] of Object.entries(data)) scenario.add(new Option(run.label, key));
 
 function stop() {
   clearInterval(timer);
@@ -88,11 +89,13 @@ play.addEventListener('click', () => {
   if (seek.value === seek.max) seek.value = 0;
   render();
   play.textContent = '暂停';
+  const rows = data[scenario.value].tracks[names[0]];
+  if (rows.length < 2) { stop(); return; }
   timer = setInterval(() => {
     if (seek.value === seek.max) { stop(); return; }
     seek.value = Number(seek.value) + 1;
     render();
-  }, 200);
+  }, 1000 * (rows[1][0] - rows[0][0]));
 });
 reset();
 </script>

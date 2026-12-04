@@ -1,0 +1,226 @@
+{
+  "protocol": {
+    "speeds_m_s": {
+      "low": 4,
+      "high": 10
+    },
+    "paths": {
+      "low": {
+        "amplitude_m": 2.5,
+        "frequency_rad_per_m": 0.11
+      },
+      "high": {
+        "amplitude_m": 5,
+        "frequency_rad_per_m": 0.23
+      }
+    },
+    "delay_control": {
+      "speed": "high",
+      "curvature": "low",
+      "seconds": [
+        0,
+        0.2,
+        0.4
+      ]
+    },
+    "evaluation_arc_m": [
+      8,
+      72
+    ],
+    "spatial_step_m": 0.1,
+    "start_offset_m": -1.5,
+    "oscillation_min_excursion_deg": 0.5
+  },
+  "dt_s": 0.05,
+  "wheelbase_m": 2.7,
+  "steering_limit_deg": 27.0,
+  "minimum_vehicle_radius_m": 5.299048364863907,
+  "scenarios": {
+    "low-speed-low-curvature-0ms": {
+      "speed_m_s": 4,
+      "curvature": "low",
+      "steering_delay_s": 0,
+      "minimum_reference_radius_m": 33.057851239669425,
+      "geometrically_feasible": true,
+      "controllers": {
+        "Pure Pursuit": {
+          "rmse_m": 0.039984877064298756,
+          "absolute_error_p95_m": 0.06153049011347351,
+          "steer_variation_deg": 24.207155312880346,
+          "steer_rate_p95_deg_s": 3.8749680197985836,
+          "steer_saturation_fraction": 0.0,
+          "steering_reversals": 1,
+          "entry_time_s": 1.3497759932944808,
+          "exit_time_s": 17.357379924376886,
+          "backward_progress_steps": 0
+        },
+        "Stanley": {
+          "rmse_m": 0.15930809990495937,
+          "absolute_error_p95_m": 0.3905436601676804,
+          "steer_variation_deg": 19.95634873481056,
+          "steer_rate_p95_deg_s": 1.8623941343483204,
+          "steer_saturation_fraction": 0.0,
+          "steering_reversals": 2,
+          "entry_time_s": 1.3276349858750118,
+          "exit_time_s": 17.299022971885623,
+          "backward_progress_steps": 0
+        }
+      }
+    },
+    "low-speed-high-curvature-0ms": {
+      "speed_m_s": 4,
+      "curvature": "high",
+      "steering_delay_s": 0,
+      "minimum_reference_radius_m": 3.7807183364839316,
+      "geometrically_feasible": false,
+      "controllers": {
+        "Pure Pursuit": {
+          "rmse_m": 0.21065585916290458,
+          "absolute_error_p95_m": 0.39315967925525347,
+          "steer_variation_deg": 195.91067454750538,
+          "steer_rate_p95_deg_s": 23.139997303074722,
+          "steer_saturation_fraction": 0.2819414657670022,
+          "steering_reversals": 4,
+          "entry_time_s": 1.1914045205238033,
+          "exit_time_s": 17.232990514354587,
+          "backward_progress_steps": 0
+        },
+        "Stanley": {
+          "rmse_m": 0.3447939167133558,
+          "absolute_error_p95_m": 0.6371148740424973,
+          "steer_variation_deg": 196.85772329730045,
+          "steer_rate_p95_deg_s": 28.771008590546593,
+          "steer_saturation_fraction": 0.3141597365867481,
+          "steering_reversals": 4,
+          "entry_time_s": 1.1768876072924677,
+          "exit_time_s": 16.51531553811925,
+          "backward_progress_steps": 0
+        }
+      }
+    },
+    "high-speed-low-curvature-0ms": {
+      "speed_m_s": 10,
+      "curvature": "low",
+      "steering_delay_s": 0,
+      "minimum_reference_radius_m": 33.057851239669425,
+      "geometrically_feasible": true,
+      "controllers": {
+        "Pure Pursuit": {
+          "rmse_m": 0.14298450111403546,
+          "absolute_error_p95_m": 0.3005641256854364,
+          "steer_variation_deg": 23.318158033647872,
+          "steer_rate_p95_deg_s": 4.631383525174434,
+          "steer_saturation_fraction": 0.0,
+          "steering_reversals": 2,
+          "entry_time_s": 0.5304519861929995,
+          "exit_time_s": 6.934067396573552,
+          "backward_progress_steps": 0
+        },
+        "Stanley": {
+          "rmse_m": 0.2810449687261927,
+          "absolute_error_p95_m": 0.7450170292401515,
+          "steer_variation_deg": 20.908508156712827,
+          "steer_rate_p95_deg_s": 4.895168658110542,
+          "steer_saturation_fraction": 0.0,
+          "steering_reversals": 2,
+          "entry_time_s": 0.5268080051167564,
+          "exit_time_s": 6.907736684162497,
+          "backward_progress_steps": 0
+        }
+      }
+    },
+    "high-speed-high-curvature-0ms": {
+      "speed_m_s": 10,
+      "curvature": "high",
+      "steering_delay_s": 0,
+      "minimum_reference_radius_m": 3.7807183364839316,
+      "geometrically_feasible": false,
+      "controllers": {
+        "Pure Pursuit": {
+          "rmse_m": 0.49377822990113923,
+          "absolute_error_p95_m": 0.651247907614798,
+          "steer_variation_deg": 193.69296340795924,
+          "steer_rate_p95_deg_s": 52.61910433065336,
+          "steer_saturation_fraction": 0.08842383231962458,
+          "steering_reversals": 4,
+          "entry_time_s": 0.4698533038400605,
+          "exit_time_s": 6.719707669877504,
+          "backward_progress_steps": 0
+        },
+        "Stanley": {
+          "rmse_m": 0.3570481359057458,
+          "absolute_error_p95_m": 0.7937675045860602,
+          "steer_variation_deg": 197.42230599071405,
+          "steer_rate_p95_deg_s": 70.87441721838553,
+          "steer_saturation_fraction": 0.30409689290445,
+          "steering_reversals": 4,
+          "entry_time_s": 0.4685598043301204,
+          "exit_time_s": 6.6329752218966656,
+          "backward_progress_steps": 0
+        }
+      }
+    },
+    "high-speed-low-curvature-200ms": {
+      "speed_m_s": 10,
+      "curvature": "low",
+      "steering_delay_s": 0.2,
+      "minimum_reference_radius_m": 33.057851239669425,
+      "geometrically_feasible": true,
+      "controllers": {
+        "Pure Pursuit": {
+          "rmse_m": 0.1865179995602226,
+          "absolute_error_p95_m": 0.450893163088153,
+          "steer_variation_deg": 79.02174491811436,
+          "steer_rate_p95_deg_s": 43.79499078743058,
+          "steer_saturation_fraction": 0.0,
+          "steering_reversals": 6,
+          "entry_time_s": 0.5290835362143622,
+          "exit_time_s": 6.960623295627105,
+          "backward_progress_steps": 0
+        },
+        "Stanley": {
+          "rmse_m": 0.24104483338393068,
+          "absolute_error_p95_m": 0.46891218329771905,
+          "steer_variation_deg": 66.77426545690926,
+          "steer_rate_p95_deg_s": 41.14992081410635,
+          "steer_saturation_fraction": 0.0,
+          "steering_reversals": 8,
+          "entry_time_s": 0.5268607453684534,
+          "exit_time_s": 6.921785643557246,
+          "backward_progress_steps": 0
+        }
+      }
+    },
+    "high-speed-low-curvature-400ms": {
+      "speed_m_s": 10,
+      "curvature": "low",
+      "steering_delay_s": 0.4,
+      "minimum_reference_radius_m": 33.057851239669425,
+      "geometrically_feasible": true,
+      "controllers": {
+        "Pure Pursuit": {
+          "rmse_m": 2.614612506399152,
+          "absolute_error_p95_m": 4.126524087145797,
+          "steer_variation_deg": 310.0716448161716,
+          "steer_rate_p95_deg_s": 131.25547962782431,
+          "steer_saturation_fraction": 0.6285582776389265,
+          "steering_reversals": 5,
+          "entry_time_s": 0.5245806870314463,
+          "exit_time_s": 8.436964038105295,
+          "backward_progress_steps": 0
+        },
+        "Stanley": {
+          "rmse_m": 1.73489570021859,
+          "absolute_error_p95_m": 2.665570834347783,
+          "steer_variation_deg": 360.10829793911523,
+          "steer_rate_p95_deg_s": 164.54304869014533,
+          "steer_saturation_fraction": 0.6300993726450886,
+          "steering_reversals": 6,
+          "entry_time_s": 0.5244673566837188,
+          "exit_time_s": 7.87215202454157,
+          "backward_progress_steps": 0
+        }
+      }
+    }
+  }
+}

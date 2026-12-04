@@ -10,6 +10,10 @@ def wrap(angle):
     return (angle + pi) % (2 * pi) - pi
 
 
+def clip_steering(command, limit):
+    return max(-limit, min(limit, command))
+
+
 @dataclass(frozen=True)
 class Vehicle:
     x: float

@@ -1,0 +1,12 @@
+{
+  "speeds_m_s": {"low": 4, "high": 10},
+  "paths": {
+    "low": {"amplitude_m": 2.5, "frequency_rad_per_m": 0.11},
+    "high": {"amplitude_m": 5, "frequency_rad_per_m": 0.23}
+  },
+  "delay_control": {"speed": "high", "curvature": "low", "seconds": [0, 0.20, 0.40]},
+  "evaluation_arc_m": [8, 72],
+  "spatial_step_m": 0.1,
+  "start_offset_m": -1.5,
+  "oscillation_min_excursion_deg": 0.5
+}
