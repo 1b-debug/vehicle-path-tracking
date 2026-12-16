@@ -1,0 +1,1155 @@
+{
+  "pp-0.00-0-0": {
+    "complete": true,
+    "steps": 194,
+    "statuses": {
+      "ok": 194
+    },
+    "command_ms_p50_p95": [
+      0.3992500000151722,
+      0.6045899999890024
+    ],
+    "first_ms": 0.4733999999757543,
+    "deadline_misses": 0,
+    "rmse_m": 0.20517330315696777,
+    "absolute_error_p95_m": 0.27562151493960074,
+    "steer_variation_deg": 135.6720486522808,
+    "steer_rate_p95_deg_s": 21.64147128308618,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.1044052111178997,
+    "exit_time_s": 9.611992339372836,
+    "backward_progress_steps": 0,
+    "elapsed_s": 8.507587128254936,
+    "trace_sha256_lf": "b9795eead34dfb3b06ac07f1309cfb47690fc28d421db90aa4ad467c99b56161"
+  },
+  "pp-0.00-0-1": {
+    "complete": true,
+    "steps": 266,
+    "statuses": {
+      "ok": 266
+    },
+    "command_ms_p50_p95": [
+      0.3395000000239179,
+      0.5532249999902206
+    ],
+    "first_ms": 0.38250000000061846,
+    "deadline_misses": 0,
+    "rmse_m": 0.14210450145710635,
+    "absolute_error_p95_m": 0.18002990440308161,
+    "steer_variation_deg": 143.14432209138968,
+    "steer_rate_p95_deg_s": 16.786561720805544,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.39365739552974,
+    "exit_time_s": 13.203028603456175,
+    "backward_progress_steps": 0,
+    "elapsed_s": 11.809371207926436,
+    "trace_sha256_lf": "11cdc1703d60d29e3760d2c5103ca2519521f4d806df53fb44fa96d45809d672"
+  },
+  "pp-0.00-1-0": {
+    "complete": true,
+    "steps": 194,
+    "statuses": {
+      "ok": 194
+    },
+    "command_ms_p50_p95": [
+      0.32214999995971993,
+      0.4827900000378804
+    ],
+    "first_ms": 0.3578999999831467,
+    "deadline_misses": 0,
+    "rmse_m": 0.20517330315696777,
+    "absolute_error_p95_m": 0.27562151493960074,
+    "steer_variation_deg": 135.6720486522808,
+    "steer_rate_p95_deg_s": 21.64147128308618,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.1044052111178997,
+    "exit_time_s": 9.611992339372836,
+    "backward_progress_steps": 0,
+    "elapsed_s": 8.507587128254936,
+    "trace_sha256_lf": "60d3b93b47f3c03254f52a6d403e065a6249527a221309aa65bac06095d233eb"
+  },
+  "pp-0.00-1-1": {
+    "complete": true,
+    "steps": 266,
+    "statuses": {
+      "ok": 266
+    },
+    "command_ms_p50_p95": [
+      0.3210000000137825,
+      0.5050500000010061
+    ],
+    "first_ms": 0.4556999999749678,
+    "deadline_misses": 0,
+    "rmse_m": 0.14210450145710635,
+    "absolute_error_p95_m": 0.18002990440308161,
+    "steer_variation_deg": 143.14432209138968,
+    "steer_rate_p95_deg_s": 16.786561720805544,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.39365739552974,
+    "exit_time_s": 13.203028603456175,
+    "backward_progress_steps": 0,
+    "elapsed_s": 11.809371207926436,
+    "trace_sha256_lf": "ca68f13c1f8db9f8a0ddc43f17a1cffa8a8872e6a518907432173320a2fce137"
+  },
+  "pp-0.20-0-0": {
+    "complete": true,
+    "steps": 196,
+    "statuses": {
+      "ok": 196
+    },
+    "command_ms_p50_p95": [
+      0.33765000003427303,
+      0.5444500000351127
+    ],
+    "first_ms": 0.5130999999778396,
+    "deadline_misses": 0,
+    "rmse_m": 0.11268773395019804,
+    "absolute_error_p95_m": 0.2271913948935046,
+    "steer_variation_deg": 159.08884031589108,
+    "steer_rate_p95_deg_s": 30.52244248023837,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.1257257261055498,
+    "exit_time_s": 9.734065489141178,
+    "backward_progress_steps": 0,
+    "elapsed_s": 8.608339763035628,
+    "trace_sha256_lf": "ae74b26e56ee0281e5ef1589f2fc06295b1e3f8b19ea95c18eb34f3af2c7dbd3"
+  },
+  "pp-0.20-0-1": {
+    "complete": true,
+    "steps": 268,
+    "statuses": {
+      "ok": 268
+    },
+    "command_ms_p50_p95": [
+      0.33055000000103973,
+      0.5168000000026041
+    ],
+    "first_ms": 0.7198999999786793,
+    "deadline_misses": 0,
+    "rmse_m": 0.05029761836559412,
+    "absolute_error_p95_m": 0.0924612808795151,
+    "steer_variation_deg": 152.9380334997934,
+    "steer_rate_p95_deg_s": 17.4052772695048,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.418396227757589,
+    "exit_time_s": 13.325002825019967,
+    "backward_progress_steps": 0,
+    "elapsed_s": 11.906606597262378,
+    "trace_sha256_lf": "8b62b8e1893b331c34ce768e8023eac2bb8a47c366c16b25a9765529f9bbe66f"
+  },
+  "pp-0.20-1-0": {
+    "complete": true,
+    "steps": 194,
+    "statuses": {
+      "ok": 194
+    },
+    "command_ms_p50_p95": [
+      0.365700000003244,
+      0.5700800000397521
+    ],
+    "first_ms": 0.3775999999788837,
+    "deadline_misses": 0,
+    "rmse_m": 0.206614424124568,
+    "absolute_error_p95_m": 0.2774573759750083,
+    "steer_variation_deg": 135.966576818617,
+    "steer_rate_p95_deg_s": 21.65818578374187,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.1001159894571568,
+    "exit_time_s": 9.606647723215351,
+    "backward_progress_steps": 0,
+    "elapsed_s": 8.506531733758194,
+    "trace_sha256_lf": "b428ee4ee0af7e6e424db60950a2f47c8451e5d0fe7de3164348640bf5150948"
+  },
+  "pp-0.20-1-1": {
+    "complete": true,
+    "steps": 265,
+    "statuses": {
+      "ok": 265
+    },
+    "command_ms_p50_p95": [
+      0.33780000001115695,
+      0.5066499999998086
+    ],
+    "first_ms": 0.5423000000064349,
+    "deadline_misses": 0,
+    "rmse_m": 0.13686023267116615,
+    "absolute_error_p95_m": 0.17254284454452076,
+    "steer_variation_deg": 141.05109157421063,
+    "steer_rate_p95_deg_s": 18.189739474265917,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 4,
+    "entry_time_s": 1.3837789724038012,
+    "exit_time_s": 13.18081357411371,
+    "backward_progress_steps": 0,
+    "elapsed_s": 11.797034601709909,
+    "trace_sha256_lf": "e713e91339ffef983485b3911f710e18c46ab2eb3cb3e72595261ec45bd96339"
+  },
+  "pp-0.40-0-0": {
+    "complete": true,
+    "steps": 223,
+    "statuses": {
+      "ok": 223
+    },
+    "command_ms_p50_p95": [
+      0.3335000000106447,
+      0.525440000023991
+    ],
+    "first_ms": 0.36800000003722744,
+    "deadline_misses": 0,
+    "rmse_m": 1.538685573419157,
+    "absolute_error_p95_m": 3.3144855417192236,
+    "steer_variation_deg": 337.4684824185375,
+    "steer_rate_p95_deg_s": 108.7753591400598,
+    "steer_saturation_fraction": 0.4891246571705718,
+    "steering_reversals": 6,
+    "entry_time_s": 1.153379758421954,
+    "exit_time_s": 11.082310536866508,
+    "backward_progress_steps": 0,
+    "elapsed_s": 9.928930778444554,
+    "trace_sha256_lf": "fb5efd4be8e4fa1164096abf60a482755dd20ee11f713e523992bc4622f800af"
+  },
+  "pp-0.40-0-1": {
+    "complete": true,
+    "steps": 293,
+    "statuses": {
+      "ok": 293
+    },
+    "command_ms_p50_p95": [
+      0.32110000000784567,
+      0.43982000001960825
+    ],
+    "first_ms": 0.4794000000174492,
+    "deadline_misses": 0,
+    "rmse_m": 0.9840657903113481,
+    "absolute_error_p95_m": 1.736585665599646,
+    "steer_variation_deg": 390.8046815981787,
+    "steer_rate_p95_deg_s": 106.73791707121786,
+    "steer_saturation_fraction": 0.46389760435962274,
+    "steering_reversals": 7,
+    "entry_time_s": 1.4531519841515592,
+    "exit_time_s": 14.584570651902323,
+    "backward_progress_steps": 0,
+    "elapsed_s": 13.131418667750765,
+    "trace_sha256_lf": "1afc963f3b10430c58e2f046c1e87b4752df788ed272a08247a1e63a8f26115e"
+  },
+  "pp-0.40-1-0": {
+    "complete": true,
+    "steps": 194,
+    "statuses": {
+      "ok": 194
+    },
+    "command_ms_p50_p95": [
+      0.3554000000178803,
+      0.6170949999898312
+    ],
+    "first_ms": 0.3962999999771455,
+    "deadline_misses": 0,
+    "rmse_m": 0.20687290220316498,
+    "absolute_error_p95_m": 0.27808085449680914,
+    "steer_variation_deg": 136.0120114683183,
+    "steer_rate_p95_deg_s": 21.662776699396897,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.0994679742524134,
+    "exit_time_s": 9.60578167352548,
+    "backward_progress_steps": 0,
+    "elapsed_s": 8.506313699273067,
+    "trace_sha256_lf": "1e46e6784d2409f60341462b49ac3ae06793df96a3deff021784a26b945698e5"
+  },
+  "pp-0.40-1-1": {
+    "complete": true,
+    "steps": 265,
+    "statuses": {
+      "ok": 265
+    },
+    "command_ms_p50_p95": [
+      0.34229999999979555,
+      0.530999999978121
+    ],
+    "first_ms": 0.3637000000367152,
+    "deadline_misses": 0,
+    "rmse_m": 0.12472345971212963,
+    "absolute_error_p95_m": 0.1542381000405493,
+    "steer_variation_deg": 135.55835496296564,
+    "steer_rate_p95_deg_s": 20.12498748803507,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 4,
+    "entry_time_s": 1.3789465215521721,
+    "exit_time_s": 13.165670404514524,
+    "backward_progress_steps": 0,
+    "elapsed_s": 11.786723882962352,
+    "trace_sha256_lf": "ed065e279ee912da56cc378f2d18990df3f065957b620393845ce94c255bb979"
+  },
+  "stanley-0.00-0-0": {
+    "complete": true,
+    "steps": 191,
+    "statuses": {
+      "ok": 191
+    },
+    "command_ms_p50_p95": [
+      0.30200000003333116,
+      0.5423000000064349
+    ],
+    "first_ms": 0.3745000000208165,
+    "deadline_misses": 0,
+    "rmse_m": 0.22011941920676073,
+    "absolute_error_p95_m": 0.4241969001482182,
+    "steer_variation_deg": 139.54919430547818,
+    "steer_rate_p95_deg_s": 22.05683617993809,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.0891005727892153,
+    "exit_time_s": 9.476890875661358,
+    "backward_progress_steps": 0,
+    "elapsed_s": 8.387790302872142,
+    "trace_sha256_lf": "31cc35352284467012e4109a17117cd108b142f2f9bcb3e0e7a11fa3339df273"
+  },
+  "stanley-0.00-0-1": {
+    "complete": true,
+    "steps": 261,
+    "statuses": {
+      "ok": 261
+    },
+    "command_ms_p50_p95": [
+      0.30699999996386396,
+      0.48254999998675885
+    ],
+    "first_ms": 0.46809999997776686,
+    "deadline_misses": 0,
+    "rmse_m": 0.24786069516600828,
+    "absolute_error_p95_m": 0.4520122852233452,
+    "steer_variation_deg": 140.3307261890998,
+    "steer_rate_p95_deg_s": 19.697008650625648,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.3652563351324094,
+    "exit_time_s": 12.969864662506481,
+    "backward_progress_steps": 0,
+    "elapsed_s": 11.604608327374072,
+    "trace_sha256_lf": "6d8e2043103e276663c46af5a8d79924f629c933b1876bbe3f945f1fb04f2e9a"
+  },
+  "stanley-0.00-1-0": {
+    "complete": true,
+    "steps": 191,
+    "statuses": {
+      "ok": 191
+    },
+    "command_ms_p50_p95": [
+      0.3201999999760119,
+      0.5190999999626911
+    ],
+    "first_ms": 0.33889999997427367,
+    "deadline_misses": 0,
+    "rmse_m": 0.22011941920676073,
+    "absolute_error_p95_m": 0.4241969001482182,
+    "steer_variation_deg": 139.54919430547818,
+    "steer_rate_p95_deg_s": 22.05683617993809,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.0891005727892153,
+    "exit_time_s": 9.476890875661358,
+    "backward_progress_steps": 0,
+    "elapsed_s": 8.387790302872142,
+    "trace_sha256_lf": "9fcc54e3594bc83713970f7f3616a52dde627b748fa9ed3244913015655fc65a"
+  },
+  "stanley-0.00-1-1": {
+    "complete": true,
+    "steps": 261,
+    "statuses": {
+      "ok": 261
+    },
+    "command_ms_p50_p95": [
+      0.31909999995605176,
+      0.4847499999982574
+    ],
+    "first_ms": 0.3640999999561245,
+    "deadline_misses": 0,
+    "rmse_m": 0.24786069516600828,
+    "absolute_error_p95_m": 0.4520122852233452,
+    "steer_variation_deg": 140.3307261890998,
+    "steer_rate_p95_deg_s": 19.697008650625648,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.3652563351324094,
+    "exit_time_s": 12.969864662506481,
+    "backward_progress_steps": 0,
+    "elapsed_s": 11.604608327374072,
+    "trace_sha256_lf": "708435f3394f3232f76cc9d4cc080811027ca5f5e1eba869359765201fed0676"
+  },
+  "stanley-0.20-0-0": {
+    "complete": true,
+    "steps": 194,
+    "statuses": {
+      "ok": 194
+    },
+    "command_ms_p50_p95": [
+      0.3070500000035281,
+      0.3879250000380806
+    ],
+    "first_ms": 0.33759999996618717,
+    "deadline_misses": 0,
+    "rmse_m": 0.17771706787590769,
+    "absolute_error_p95_m": 0.30945142914253715,
+    "steer_variation_deg": 165.11018381715007,
+    "steer_rate_p95_deg_s": 37.00837637114444,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.1063776161348262,
+    "exit_time_s": 9.631571930418023,
+    "backward_progress_steps": 0,
+    "elapsed_s": 8.525194314283196,
+    "trace_sha256_lf": "7c32bf140b97c715f01fda01b781e86cc1e57313f59ef44cf21e58973666d301"
+  },
+  "stanley-0.20-0-1": {
+    "complete": true,
+    "steps": 264,
+    "statuses": {
+      "ok": 264
+    },
+    "command_ms_p50_p95": [
+      0.304900000003272,
+      0.45352000002196746
+    ],
+    "first_ms": 0.330500000018219,
+    "deadline_misses": 0,
+    "rmse_m": 0.18941083629196676,
+    "absolute_error_p95_m": 0.32152807774277276,
+    "steer_variation_deg": 157.22360151985245,
+    "steer_rate_p95_deg_s": 22.441480400478945,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.3870926585924068,
+    "exit_time_s": 13.143147912834436,
+    "backward_progress_steps": 0,
+    "elapsed_s": 11.75605525424203,
+    "trace_sha256_lf": "74982586bb74d73cc08f400c9b9cb17a7e515c5b19b6c9e58580d974c1ef6ada"
+  },
+  "stanley-0.20-1-0": {
+    "complete": true,
+    "steps": 191,
+    "statuses": {
+      "ok": 191
+    },
+    "command_ms_p50_p95": [
+      0.31089999998812345,
+      0.46059999999670254
+    ],
+    "first_ms": 0.3477999999859094,
+    "deadline_misses": 0,
+    "rmse_m": 0.22348419723660476,
+    "absolute_error_p95_m": 0.44377948200109346,
+    "steer_variation_deg": 139.5345621991675,
+    "steer_rate_p95_deg_s": 23.389928680285106,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.0872854313069957,
+    "exit_time_s": 9.473968695377247,
+    "backward_progress_steps": 0,
+    "elapsed_s": 8.386683264070252,
+    "trace_sha256_lf": "10d8f3889dc2bc4857f6b40afa77f6160dc53fb78e63f82de3bbf19bf1691513"
+  },
+  "stanley-0.20-1-1": {
+    "complete": true,
+    "steps": 261,
+    "statuses": {
+      "ok": 261
+    },
+    "command_ms_p50_p95": [
+      0.3119000000424421,
+      0.465550000001258
+    ],
+    "first_ms": 0.3470999999990454,
+    "deadline_misses": 0,
+    "rmse_m": 0.25386972185468526,
+    "absolute_error_p95_m": 0.481756297824713,
+    "steer_variation_deg": 139.13267745296739,
+    "steer_rate_p95_deg_s": 19.692598938261547,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.3604630125640984,
+    "exit_time_s": 12.962410793000446,
+    "backward_progress_steps": 0,
+    "elapsed_s": 11.601947780436348,
+    "trace_sha256_lf": "8fab4ab926e4bdd8229a34af076a756ca1a40af5cb4f295984f4192fc412f043"
+  },
+  "stanley-0.40-0-0": {
+    "complete": true,
+    "steps": 214,
+    "statuses": {
+      "ok": 214
+    },
+    "command_ms_p50_p95": [
+      0.3110500000218508,
+      0.49093500003039026
+    ],
+    "first_ms": 0.33020000000760774,
+    "deadline_misses": 0,
+    "rmse_m": 1.075019629279596,
+    "absolute_error_p95_m": 2.0937522702809357,
+    "steer_variation_deg": 389.4697726354068,
+    "steer_rate_p95_deg_s": 136.3239905532305,
+    "steer_saturation_fraction": 0.48902192320508797,
+    "steering_reversals": 7,
+    "entry_time_s": 1.1315820767380447,
+    "exit_time_s": 10.603088304007926,
+    "backward_progress_steps": 0,
+    "elapsed_s": 9.471506227269881,
+    "trace_sha256_lf": "ea0eceef0163136565db7679936cbe1e446c94af45734b12a644ce51a537d795"
+  },
+  "stanley-0.40-0-1": {
+    "complete": true,
+    "steps": 273,
+    "statuses": {
+      "ok": 273
+    },
+    "command_ms_p50_p95": [
+      0.304900000003272,
+      0.42868999997835994
+    ],
+    "first_ms": 0.3257999999846106,
+    "deadline_misses": 0,
+    "rmse_m": 0.41877137608977805,
+    "absolute_error_p95_m": 0.6861418666268259,
+    "steer_variation_deg": 438.14225729719465,
+    "steer_rate_p95_deg_s": 93.10554379804523,
+    "steer_saturation_fraction": 0.341096627865415,
+    "steering_reversals": 9,
+    "entry_time_s": 1.4189389460785033,
+    "exit_time_s": 13.563636447329687,
+    "backward_progress_steps": 0,
+    "elapsed_s": 12.144697501251184,
+    "trace_sha256_lf": "0e6825a063c7bba1edeef633959eefebea4fc0994a34862c6297ac13cebadd30"
+  },
+  "stanley-0.40-1-0": {
+    "complete": true,
+    "steps": 191,
+    "statuses": {
+      "ok": 191
+    },
+    "command_ms_p50_p95": [
+      0.31100000001060835,
+      0.4204999999615211
+    ],
+    "first_ms": 0.34040000002732995,
+    "deadline_misses": 0,
+    "rmse_m": 0.21581207254989768,
+    "absolute_error_p95_m": 0.4053951321228447,
+    "steer_variation_deg": 139.46299371310153,
+    "steer_rate_p95_deg_s": 23.5215602472394,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.0907987101568866,
+    "exit_time_s": 9.480161686982797,
+    "backward_progress_steps": 0,
+    "elapsed_s": 8.389362976825911,
+    "trace_sha256_lf": "66944bd1d50f65b554d71877ce8da83d5149f7187ebc2cc98a61b03dffa83a00"
+  },
+  "stanley-0.40-1-1": {
+    "complete": true,
+    "steps": 261,
+    "statuses": {
+      "ok": 261
+    },
+    "command_ms_p50_p95": [
+      0.3317000000038206,
+      0.5480499999919175
+    ],
+    "first_ms": 0.3506999999558502,
+    "deadline_misses": 0,
+    "rmse_m": 0.2536019415691354,
+    "absolute_error_p95_m": 0.4797390329715954,
+    "steer_variation_deg": 135.29965436094028,
+    "steer_rate_p95_deg_s": 21.66964271932117,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.363613105171352,
+    "exit_time_s": 12.970658993365976,
+    "backward_progress_steps": 0,
+    "elapsed_s": 11.607045888194625,
+    "trace_sha256_lf": "ac06d24ba8d08fc8889502a3a56b66fed193bcdcfba07daa9a907cf202ee53a1"
+  },
+  "lqr-0.00-0-0": {
+    "complete": true,
+    "steps": 195,
+    "statuses": {
+      "ok": 195
+    },
+    "command_ms_p50_p95": [
+      3.0462000000284206,
+      5.901220000021112
+    ],
+    "first_ms": 3.0206000000134736,
+    "deadline_misses": 0,
+    "rmse_m": 0.0631413299911633,
+    "absolute_error_p95_m": 0.09517533394053353,
+    "steer_variation_deg": 158.1310507257653,
+    "steer_rate_p95_deg_s": 26.660189857247598,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.1193303827662107,
+    "exit_time_s": 9.69285570493015,
+    "backward_progress_steps": 0,
+    "elapsed_s": 8.573525322163938,
+    "trace_sha256_lf": "27a84f9ae0137fcdddf700dbc443f44aa1a8e51466fedacd0f924e6766f4a306"
+  },
+  "lqr-0.00-0-1": {
+    "complete": true,
+    "steps": 268,
+    "statuses": {
+      "ok": 268
+    },
+    "command_ms_p50_p95": [
+      3.9596000000017284,
+      5.146249999972949
+    ],
+    "first_ms": 2.859699999987697,
+    "deadline_misses": 0,
+    "rmse_m": 0.04011531071077917,
+    "absolute_error_p95_m": 0.05667659723520315,
+    "steer_variation_deg": 158.01365913879738,
+    "steer_rate_p95_deg_s": 21.572033073873147,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.4143190284015605,
+    "exit_time_s": 13.309820256147733,
+    "backward_progress_steps": 0,
+    "elapsed_s": 11.895501227746172,
+    "trace_sha256_lf": "e8fa787057a4b57356bc35036b39b239233767c0ca08bacc53942f10b737a1c0"
+  },
+  "lqr-0.00-1-0": {
+    "complete": true,
+    "steps": 195,
+    "statuses": {
+      "ok": 195
+    },
+    "command_ms_p50_p95": [
+      2.855399999987185,
+      3.2670599999846672
+    ],
+    "first_ms": 3.010499999959393,
+    "deadline_misses": 0,
+    "rmse_m": 0.0631413299911633,
+    "absolute_error_p95_m": 0.09517533394053353,
+    "steer_variation_deg": 158.1310507257653,
+    "steer_rate_p95_deg_s": 26.660189857247598,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.1193303827662107,
+    "exit_time_s": 9.69285570493015,
+    "backward_progress_steps": 0,
+    "elapsed_s": 8.573525322163938,
+    "trace_sha256_lf": "aeecda8cbbdf96b632a36b803310013e93f914aba962d965dade07bd5836c7af"
+  },
+  "lqr-0.00-1-1": {
+    "complete": true,
+    "steps": 268,
+    "statuses": {
+      "ok": 268
+    },
+    "command_ms_p50_p95": [
+      4.180649999995012,
+      6.575574999970968
+    ],
+    "first_ms": 2.799600000003011,
+    "deadline_misses": 0,
+    "rmse_m": 0.04011531071077917,
+    "absolute_error_p95_m": 0.05667659723520315,
+    "steer_variation_deg": 158.01365913879738,
+    "steer_rate_p95_deg_s": 21.572033073873147,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.4143190284015605,
+    "exit_time_s": 13.309820256147733,
+    "backward_progress_steps": 0,
+    "elapsed_s": 11.895501227746172,
+    "trace_sha256_lf": "493bbdaf9dd403ebdd2d9d5cc72e1604e13dde17c4e5435d520561f6cc1ce565"
+  },
+  "lqr-0.20-0-0": {
+    "complete": true,
+    "steps": 197,
+    "statuses": {
+      "ok": 197
+    },
+    "command_ms_p50_p95": [
+      2.9107000000294647,
+      3.4437499999910415
+    ],
+    "first_ms": 3.551599999980226,
+    "deadline_misses": 0,
+    "rmse_m": 0.20138141191836473,
+    "absolute_error_p95_m": 0.3182016280717014,
+    "steer_variation_deg": 218.86773201578518,
+    "steer_rate_p95_deg_s": 55.22124959660266,
+    "steer_saturation_fraction": 0.03122495139294114,
+    "steering_reversals": 11,
+    "entry_time_s": 1.1481017898978412,
+    "exit_time_s": 9.798501757431568,
+    "backward_progress_steps": 0,
+    "elapsed_s": 8.650399967533726,
+    "trace_sha256_lf": "725df99b8fd32f334fdf629e8f1430f9661bd488a29668cbb0bcab117ae66fba"
+  },
+  "lqr-0.20-0-1": {
+    "complete": true,
+    "steps": 270,
+    "statuses": {
+      "ok": 270
+    },
+    "command_ms_p50_p95": [
+      3.981099999975868,
+      5.465980000047921
+    ],
+    "first_ms": 2.9647000000068147,
+    "deadline_misses": 0,
+    "rmse_m": 0.12812467636791156,
+    "absolute_error_p95_m": 0.19822277263135038,
+    "steer_variation_deg": 167.48428888590752,
+    "steer_rate_p95_deg_s": 25.67387241246229,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.4465289204037055,
+    "exit_time_s": 13.427796107364808,
+    "backward_progress_steps": 0,
+    "elapsed_s": 11.981267186961102,
+    "trace_sha256_lf": "1bee8850b271c4fce069834c219af2d3f1c13104ef935f5e2377f78b59ab7ea9"
+  },
+  "lqr-0.20-1-0": {
+    "complete": true,
+    "steps": 195,
+    "statuses": {
+      "ok": 195
+    },
+    "command_ms_p50_p95": [
+      3.0135999999743035,
+      5.5702799999949075
+    ],
+    "first_ms": 3.040600000019822,
+    "deadline_misses": 0,
+    "rmse_m": 0.06277826451590236,
+    "absolute_error_p95_m": 0.0949675722934683,
+    "steer_variation_deg": 158.15737298292106,
+    "steer_rate_p95_deg_s": 26.671120703575735,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.1127526753987744,
+    "exit_time_s": 9.685233232888615,
+    "backward_progress_steps": 0,
+    "elapsed_s": 8.572480557489842,
+    "trace_sha256_lf": "dc9a39816df3d1f05bbc34b9c1f49b953ce46c54528be8229bfa67bb8378a8a2"
+  },
+  "lqr-0.20-1-1": {
+    "complete": true,
+    "steps": 267,
+    "statuses": {
+      "ok": 267
+    },
+    "command_ms_p50_p95": [
+      4.166999999995369,
+      6.077840000011746
+    ],
+    "first_ms": 2.9141999999637846,
+    "deadline_misses": 0,
+    "rmse_m": 0.03573517130439349,
+    "absolute_error_p95_m": 0.051624171207676844,
+    "steer_variation_deg": 157.03553902884804,
+    "steer_rate_p95_deg_s": 22.32241402237863,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 4,
+    "entry_time_s": 1.4018537249919443,
+    "exit_time_s": 13.290031683991335,
+    "backward_progress_steps": 0,
+    "elapsed_s": 11.88817795899939,
+    "trace_sha256_lf": "f1a872379301eee06390413d30068c60ac6fd392e6271835c46de96e522d94f3"
+  },
+  "lqr-0.40-0-0": {
+    "complete": true,
+    "steps": 256,
+    "statuses": {
+      "ok": 256
+    },
+    "command_ms_p50_p95": [
+      2.9623499999900105,
+      4.020275000030438
+    ],
+    "first_ms": 5.788499999994201,
+    "deadline_misses": 0,
+    "rmse_m": 2.6396029919599866,
+    "absolute_error_p95_m": 5.109047556109156,
+    "steer_variation_deg": 326.8339951529241,
+    "steer_rate_p95_deg_s": 188.6646414082871,
+    "steer_saturation_fraction": 0.8682264215497836,
+    "steering_reversals": 6,
+    "entry_time_s": 1.1979898302164709,
+    "exit_time_s": 12.721040242959475,
+    "backward_progress_steps": 0,
+    "elapsed_s": 11.523050412743004,
+    "trace_sha256_lf": "6678187b9807ea5fdc2a2ba860206892d0684810f8b8e9fd171f0b772608ca10"
+  },
+  "lqr-0.40-0-1": {
+    "complete": true,
+    "steps": 304,
+    "statuses": {
+      "ok": 304
+    },
+    "command_ms_p50_p95": [
+      4.422349999970265,
+      14.66586999999029
+    ],
+    "first_ms": 2.9516000000171516,
+    "deadline_misses": 0,
+    "rmse_m": 1.22091097927571,
+    "absolute_error_p95_m": 2.268669374799087,
+    "steer_variation_deg": 413.96372632708557,
+    "steer_rate_p95_deg_s": 137.86775170176682,
+    "steer_saturation_fraction": 0.6688476088713335,
+    "steering_reversals": 7,
+    "entry_time_s": 1.5041502331426206,
+    "exit_time_s": 15.1202745319765,
+    "backward_progress_steps": 0,
+    "elapsed_s": 13.61612429883388,
+    "trace_sha256_lf": "76382956e0a7005f5d1035b9398f239f44797f4be7a087cebd2031b19de5a3db"
+  },
+  "lqr-0.40-1-0": {
+    "complete": true,
+    "steps": 195,
+    "statuses": {
+      "ok": 195
+    },
+    "command_ms_p50_p95": [
+      5.927999999983058,
+      7.97832000002927
+    ],
+    "first_ms": 6.0462000000143235,
+    "deadline_misses": 0,
+    "rmse_m": 0.06142373713673466,
+    "absolute_error_p95_m": 0.09376362482264379,
+    "steer_variation_deg": 158.7392458675413,
+    "steer_rate_p95_deg_s": 26.912263787569326,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.1078943064719513,
+    "exit_time_s": 9.678244328463391,
+    "backward_progress_steps": 0,
+    "elapsed_s": 8.57035002199144,
+    "trace_sha256_lf": "b62ad969d88896818b3f95f4a309b47294d17e667f714ba3f27be365c3b76b71"
+  },
+  "lqr-0.40-1-1": {
+    "complete": true,
+    "steps": 267,
+    "statuses": {
+      "ok": 267
+    },
+    "command_ms_p50_p95": [
+      8.344499999964228,
+      12.100880000025416
+    ],
+    "first_ms": 6.445100000007642,
+    "deadline_misses": 0,
+    "rmse_m": 0.03208856405245795,
+    "absolute_error_p95_m": 0.03875656529109381,
+    "steer_variation_deg": 154.23431129288628,
+    "steer_rate_p95_deg_s": 22.735750479271307,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.391335105035269,
+    "exit_time_s": 13.267115657352814,
+    "backward_progress_steps": 0,
+    "elapsed_s": 11.875780552317545,
+    "trace_sha256_lf": "9e067ade9ca8a43b3ebd8c65cbea0378f0c7c3351c5e8af9ef1f057c198a760f"
+  },
+  "mpc-0.00-0-0": {
+    "complete": true,
+    "steps": 195,
+    "statuses": {
+      "solved": 194,
+      "fallback:timeout": 1
+    },
+    "command_ms_p50_p95": [
+      9.823399999959292,
+      13.328000000001335
+    ],
+    "first_ms": 10.35949999999275,
+    "deadline_misses": 1,
+    "rmse_m": 0.06507426470375516,
+    "absolute_error_p95_m": 0.09638947414901836,
+    "steer_variation_deg": 165.72463056959458,
+    "steer_rate_p95_deg_s": 28.267555847992234,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 5,
+    "entry_time_s": 1.119532569531883,
+    "exit_time_s": 9.694574600143191,
+    "backward_progress_steps": 0,
+    "elapsed_s": 8.575042030611309,
+    "trace_sha256_lf": "462d53f0cf65bc33e897c79b046b635837983fc6f31524d4dc3405e363977921"
+  },
+  "mpc-0.00-0-1": {
+    "complete": true,
+    "steps": 268,
+    "statuses": {
+      "solved": 268
+    },
+    "command_ms_p50_p95": [
+      10.631549999999379,
+      27.13188500001422
+    ],
+    "first_ms": 12.103599999989001,
+    "deadline_misses": 0,
+    "rmse_m": 0.046573557503184544,
+    "absolute_error_p95_m": 0.0895022948817295,
+    "steer_variation_deg": 156.42791159297383,
+    "steer_rate_p95_deg_s": 20.609991632208658,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.415750472688931,
+    "exit_time_s": 13.317403715736974,
+    "backward_progress_steps": 0,
+    "elapsed_s": 11.901653243048044,
+    "trace_sha256_lf": "54840027945cd365cced94b922477f66da30759ce74a0c02a817b712a7d3889e"
+  },
+  "mpc-0.00-1-0": {
+    "complete": true,
+    "steps": 195,
+    "statuses": {
+      "solved": 195
+    },
+    "command_ms_p50_p95": [
+      9.803199999964818,
+      16.198259999987382
+    ],
+    "first_ms": 9.61819999997715,
+    "deadline_misses": 0,
+    "rmse_m": 0.06413589813382932,
+    "absolute_error_p95_m": 0.09638947414901836,
+    "steer_variation_deg": 158.294248460783,
+    "steer_rate_p95_deg_s": 27.21730304848212,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.119532569531883,
+    "exit_time_s": 9.694341379898704,
+    "backward_progress_steps": 0,
+    "elapsed_s": 8.574808810366822,
+    "trace_sha256_lf": "8bd102cdb7eca7e2770be60bdc57c446836bbde41d44d78872c5731625f8eb91"
+  },
+  "mpc-0.00-1-1": {
+    "complete": true,
+    "steps": 268,
+    "statuses": {
+      "solved": 268
+    },
+    "command_ms_p50_p95": [
+      10.421649999955207,
+      18.828310000029088
+    ],
+    "first_ms": 10.051599999997052,
+    "deadline_misses": 0,
+    "rmse_m": 0.046573557503184544,
+    "absolute_error_p95_m": 0.0895022948817295,
+    "steer_variation_deg": 156.42791159297383,
+    "steer_rate_p95_deg_s": 20.609991632208658,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.415750472688931,
+    "exit_time_s": 13.317403715736974,
+    "backward_progress_steps": 0,
+    "elapsed_s": 11.901653243048044,
+    "trace_sha256_lf": "fbade01e9269d2ca5f8be5d3679eda91aa44e49030357d6b17c0a7adc3549fce"
+  },
+  "mpc-0.20-0-0": {
+    "complete": true,
+    "steps": 198,
+    "statuses": {
+      "solved": 198
+    },
+    "command_ms_p50_p95": [
+      10.193549999996776,
+      13.835209999984954
+    ],
+    "first_ms": 13.127300000007835,
+    "deadline_misses": 0,
+    "rmse_m": 0.22445761420679416,
+    "absolute_error_p95_m": 0.3507387279189334,
+    "steer_variation_deg": 235.620872376621,
+    "steer_rate_p95_deg_s": 57.76681736456542,
+    "steer_saturation_fraction": 0.05350608226661706,
+    "steering_reversals": 10,
+    "entry_time_s": 1.1477716538943619,
+    "exit_time_s": 9.809866119051772,
+    "backward_progress_steps": 0,
+    "elapsed_s": 8.662094465157411,
+    "trace_sha256_lf": "c40830d2dbb0280be23a9f3d5a065d3958fa9861a0607a13bcadd66f0fc1c6b5"
+  },
+  "mpc-0.20-0-1": {
+    "complete": true,
+    "steps": 271,
+    "statuses": {
+      "solved": 271
+    },
+    "command_ms_p50_p95": [
+      10.030999999969481,
+      11.799999999993815
+    ],
+    "first_ms": 10.109300000010535,
+    "deadline_misses": 0,
+    "rmse_m": 0.1688466559400568,
+    "absolute_error_p95_m": 0.22349511666128932,
+    "steer_variation_deg": 170.08857311348794,
+    "steer_rate_p95_deg_s": 28.155132915319463,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.4491065779964734,
+    "exit_time_s": 13.462752001189141,
+    "backward_progress_steps": 0,
+    "elapsed_s": 12.013645423192667,
+    "trace_sha256_lf": "0f1a901586af27097c93609339d49d18869a75de9043d081c8858902be0f9f89"
+  },
+  "mpc-0.20-1-0": {
+    "complete": true,
+    "steps": 195,
+    "statuses": {
+      "solved": 195
+    },
+    "command_ms_p50_p95": [
+      9.924600000033479,
+      12.40498000004208
+    ],
+    "first_ms": 8.552800000018124,
+    "deadline_misses": 0,
+    "rmse_m": 0.06303859447006553,
+    "absolute_error_p95_m": 0.09588084612999034,
+    "steer_variation_deg": 158.44268011993222,
+    "steer_rate_p95_deg_s": 26.852957148878335,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.1128064579720975,
+    "exit_time_s": 9.686085447754099,
+    "backward_progress_steps": 0,
+    "elapsed_s": 8.573278989782,
+    "trace_sha256_lf": "7774f1f16f9d39e27cab6fd2bbc523ebfc94c48aacbd2686445919240307de03"
+  },
+  "mpc-0.20-1-1": {
+    "complete": true,
+    "steps": 267,
+    "statuses": {
+      "solved": 267
+    },
+    "command_ms_p50_p95": [
+      9.729900000024827,
+      10.993700000028639
+    ],
+    "first_ms": 9.196499999973184,
+    "deadline_misses": 0,
+    "rmse_m": 0.04092225622764844,
+    "absolute_error_p95_m": 0.0811018429476935,
+    "steer_variation_deg": 155.807380772307,
+    "steer_rate_p95_deg_s": 20.530041803094743,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.4024567915557808,
+    "exit_time_s": 13.296287429363794,
+    "backward_progress_steps": 0,
+    "elapsed_s": 11.893830637808012,
+    "trace_sha256_lf": "66522f394eb7a53890494d3fd3ed7fc0983a75a21140059eb135fca49fc3153d"
+  },
+  "mpc-0.40-0-0": {
+    "complete": true,
+    "steps": 257,
+    "statuses": {
+      "solved": 257
+    },
+    "command_ms_p50_p95": [
+      9.765399999992042,
+      11.776769999994483
+    ],
+    "first_ms": 15.967900000021018,
+    "deadline_misses": 0,
+    "rmse_m": 2.7009494932934586,
+    "absolute_error_p95_m": 5.105099938085965,
+    "steer_variation_deg": 324.000000013477,
+    "steer_rate_p95_deg_s": 179.75220973842943,
+    "steer_saturation_fraction": 0.8674311294725293,
+    "steering_reversals": 5,
+    "entry_time_s": 1.194245442268184,
+    "exit_time_s": 12.77306176915,
+    "backward_progress_steps": 0,
+    "elapsed_s": 11.578816326881817,
+    "trace_sha256_lf": "f5e635bd5d352067877ef49592fb147c56c89395cfceb1932005b7519c02e54d"
+  },
+  "mpc-0.40-0-1": {
+    "complete": true,
+    "steps": 280,
+    "statuses": {
+      "solved": 280
+    },
+    "command_ms_p50_p95": [
+      9.941900000029591,
+      12.38925000001529
+    ],
+    "first_ms": 24.607599999967533,
+    "deadline_misses": 0,
+    "rmse_m": 0.6984165554745057,
+    "absolute_error_p95_m": 1.3781199235887778,
+    "steer_variation_deg": 360.3135957154991,
+    "steer_rate_p95_deg_s": 91.76567606879375,
+    "steer_saturation_fraction": 0.30419848455614923,
+    "steering_reversals": 9,
+    "entry_time_s": 1.5012179599912545,
+    "exit_time_s": 13.907132887271953,
+    "backward_progress_steps": 0,
+    "elapsed_s": 12.405914927280698,
+    "trace_sha256_lf": "239e8b2d02b7d48897c13d444da5b60b9ea6a8ec1706ec139aa20f68d89c464c"
+  },
+  "mpc-0.40-1-0": {
+    "complete": true,
+    "steps": 195,
+    "statuses": {
+      "solved": 195
+    },
+    "command_ms_p50_p95": [
+      9.739200000012715,
+      11.337999999989277
+    ],
+    "first_ms": 9.722899999985657,
+    "deadline_misses": 0,
+    "rmse_m": 0.06226299802486847,
+    "absolute_error_p95_m": 0.09482892571637205,
+    "steer_variation_deg": 158.98287109301506,
+    "steer_rate_p95_deg_s": 27.77456843602283,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.1079791488928756,
+    "exit_time_s": 9.679552506542498,
+    "backward_progress_steps": 0,
+    "elapsed_s": 8.571573357649623,
+    "trace_sha256_lf": "a33d0f0b81d81d57e41212a3ec66c05d661133c54587b54ac261b4606b8cb097"
+  },
+  "mpc-0.40-1-1": {
+    "complete": true,
+    "steps": 267,
+    "statuses": {
+      "solved": 267
+    },
+    "command_ms_p50_p95": [
+      8.246299999996154,
+      10.332819999985077
+    ],
+    "first_ms": 8.72959999998102,
+    "deadline_misses": 0,
+    "rmse_m": 0.03361334930086904,
+    "absolute_error_p95_m": 0.060616469005900744,
+    "steer_variation_deg": 153.08686298213544,
+    "steer_rate_p95_deg_s": 20.717616280213587,
+    "steer_saturation_fraction": 0.0,
+    "steering_reversals": 3,
+    "entry_time_s": 1.391583279239,
+    "exit_time_s": 13.269260769968891,
+    "backward_progress_steps": 0,
+    "elapsed_s": 11.87767749072989,
+    "trace_sha256_lf": "36c77a59e01f5214c0d02001f24560812e2a5ba4c661421008eea231966cb359"
+  }
+}

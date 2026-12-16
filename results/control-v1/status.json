@@ -1,0 +1,17 @@
+{
+  "run_id": "T12-5489de5-20261216T180858Z",
+  "started_utc": "2026-12-16T18:08:58.762841Z",
+  "last_output_utc": "2026-12-16T18:09:49.450685Z",
+  "exit_code": 0,
+  "execution": "clean local clone, no uncommitted changes at start, Windows x64 i7-14650HX, OPENBLAS_NUM_THREADS=1, Python 3.11.7, CPU only",
+  "command": "python compare_control.py results/control-v1",
+  "observations": 11304,
+  "complete_trials": 48,
+  "timeout_fallbacks": 1,
+  "source": "Self-generated bicycle simulation, no road imagery or learned models",
+  "outputs_sha256_lf": {
+    "manifest.json": "617a1d8a9da1235d13f015d6c2f80f3a935bd55ef4c9a5b654943425e07e9e4f",
+    "metrics.json": "52fab9f03df10e898233891a1a4fe08e0b146fd21ae8192e1d450c5f38b2ee84"
+  },
+  "traces": "Each key in metrics.json names a CSV. SHA-256 uses LF line endings."
+}

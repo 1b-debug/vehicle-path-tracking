@@ -1,0 +1,20 @@
+{
+  "utc": "2026-12-16T18:08:58.762841+00:00",
+  "python": "3.11.7",
+  "platform": "Windows",
+  "quick": false,
+  "hardware": "",
+  "commit": "5489de57a8e984c9451cec138304cce4cab18e9d",
+  "inputs": {
+    "experiments/speed_plan.json": "b75bd47cf2edc99abdd4ff0865e47cca344857aec7fa040d9f1bdfd47ff69a53",
+    "requirements-control.txt": "293f9d025a1cee9afba8ffb088a39251a404e9f075b88c4a5af5498b46732173",
+    "experiments/control-study.md": "51b8e7ba35cbdb870cd4027b0bc52e4068f0104556437716fd14adbca4cd0fd4",
+    "compare_control.py": "45d3bcaefa3349174d3df9492eedf745b02d95fe4ae17d20dc3a200577e8fc7b",
+    "control.py": "70ecbbccf1119caeb57bf9182a03f5b3dee80c7a5e69cebcd1ba0c8bbe848484",
+    "predictive.py": "7295941e0af6dabf27abea0b5bded7aad29ee1c7dd58f47ce172f5c995ed02d8",
+    "run_matrix.py": "ceead6c2fe01ec3e7e598aabeef781ecc4d58bec3befaf518a3bcfd5659133ed",
+    "run_speed_plan.py": "19243e3246c2887d9cbddf833cb08a0b5537f9b5674505903811770f8b93963a",
+    "simulate.py": "f53d48dbba89f942000201c905158d31d4c1332c1d102f5bc0fc9c99657294f8",
+    "speed_plan.py": "ea63fc8030d301c5b627fb615b3819e944fa2ca5327866862ce200a5b0cee768"
+  }
+}
