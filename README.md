@@ -159,7 +159,7 @@ python simulate.py
 
 自行实现的项目模块包括车辆状态更新、最近线段投影、两个控制器和仿真回放。实验路径使用代码生成。NumPy 负责数值计算，Matplotlib 生成曲线。Codex 协助编写和验证项目代码、仿真和文档。控制器的原理参考下列资料。
 
-[Pure Pursuit 技术报告](https://www.ri.cmu.edu/publications/implementation-of-the-pure-pursuit-path-tracking-algorithm/) · [Stanley 论文](https://robots.stanford.edu/papers/thrun.stanley05.pdf) · [PythonRobotics 说明](https://atsushisakai.github.io/PythonRobotics/modules/6_path_tracking/path_tracking.html)
+[Pure Pursuit 技术报告](https://www.ri.cmu.edu/publications/implementation-of-the-pure-pursuit-path-tracking-algorithm/) · [Stanley 论文元数据](https://api.crossref.org/works/10.1002/rob.20147) · [PythonRobotics 说明](https://atsushisakai.github.io/PythonRobotics/modules/6_path_tracking/path_tracking.html)
 
 ### 首轮面试追问
 

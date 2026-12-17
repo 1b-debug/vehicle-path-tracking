@@ -36,7 +36,7 @@ The previous Pure Pursuit study compared constant speed with curvature planning 
 
 The project implements vehicle dynamics, Riccati iteration, MPC objective and constraints, queue compensation and simulation. OSQP solves the QP. Codex implemented, ran, verified and documented this study under the owner's research scope and acceptance criteria. [Sources and rights](LICENSE.md)
 
-Run historical commands below only in a disposable clone using the installed environment. They regenerate the speed plan, speed and curvature matrix, and original geometric [replay](results/replay.html). No external dataset is required. See [Pure Pursuit](https://www.ri.cmu.edu/publications/implementation-of-the-pure-pursuit-path-tracking-algorithm/) and [Stanley](https://robots.stanford.edu/papers/thrun.stanley05.pdf).
+Run historical commands below only in a disposable clone using the installed environment. They regenerate the speed plan, speed and curvature matrix, and original geometric [replay](results/replay.html). No external dataset is required. See [Pure Pursuit](https://www.ri.cmu.edu/publications/implementation-of-the-pure-pursuit-path-tracking-algorithm/) and [Stanley metadata](https://api.crossref.org/works/10.1002/rob.20147).
 
 ```bash
 python -m unittest discover -s tests -v
