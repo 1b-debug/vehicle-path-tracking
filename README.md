@@ -21,18 +21,24 @@
 
 48 组都跑完了。11,304 条记录中有 1 次超时，发生在零延迟、恒速、未补偿的 MPC 组第 8.70 秒，命令耗时 62.90 ms，回退到 Pure Pursuit。该组与开启补偿组的 RMSE 分别为 0.0651 和 0.0641 m，这个差异受计时影响。控制器计算耗时与模拟的执行器延迟分别记录。实验未包含轮胎滑移、定位误差、碰撞和真实硬件控制。
 
-在 Python 3.11 的新环境中执行以下命令。第一条验证命令重算轨迹指标，最后一条在新目录重新仿真。若目录已存在，请指定新路径。使用单线程 BLAS，正式环境为 Windows x64、i7-14650HX，CPU 实测运行约 51 秒。
+误差 $e=(e_y,e_\psi)$ 由有符号横向偏移与航向差构成。LQR 给出 $u=\mathrm{clip}(f-Ke,\pm27^\circ)$，其中 $f$ 是曲率前馈。MPC 在 16 步窗口逐步限制转角。每个工况取弧长 8 至 72 m 间首次前进通过的 641 个等距点。误差、用时、饱和率和耗时均以较低为优，同时检查完成状态。
+
+从 Git 克隆的仓库根目录执行，使用全新 Python 3.11 环境和单线程 BLAS。先复算 48 条轨迹，quick 运行恒速 0.40 s 延迟下的 8 个组合，最后重跑 48 个组合。输出目录须不存在，重复运行请改名。正式环境为 Windows x64、i7-14650HX，CPU 实测约 51 秒。实机负载会改变超时次数和回退轨迹。
 
 ```bash
 python -m pip install -r requirements-control.txt
 python verify_control.py
+python -m ruff check .
 python -m pytest -q
+python compare_control.py results/quick --quick
 python compare_control.py results/reproduction
 ```
 
 项目代码实现离散模型、反馈增益迭代、MPC 代价与约束、延迟队列和仿真。OSQP 求解二次规划。Codex 负责本轮实现、实验、验证和文档，研究方向与验收要求由项目所有者指定。[来源与使用范围](LICENSE.md)
 
 ## 历史实验
+
+沿用上面的环境。历史命令会重新生成旧文件，请仅在独立副本中运行。仿真无需外部数据集。
 
 ## 曲率速度规划
 
@@ -58,10 +64,8 @@ python compare_control.py results/reproduction
 ### 复现速度规划
 
 ```powershell
-py -3.11 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m unittest discover -s tests -v
-.\.venv\Scripts\python.exe run_speed_plan.py
+python -m unittest discover -s tests -v
+python run_speed_plan.py
 ```
 
 下载回放 HTML 并用浏览器打开。可切换三种速度规划延迟工况和六种既有工况，拖动时间轴查看轨迹及状态。
@@ -114,11 +118,6 @@ py -3.11 -m venv .venv
 ## 复现
 
 ```bash
-python -m venv .venv
-# Windows PowerShell: .\.venv\Scripts\Activate.ps1
-# Linux / macOS: source .venv/bin/activate
-python -m pip install -r requirements.txt
-python -m unittest discover -s tests -v
 python run_matrix.py
 ```
 
@@ -137,7 +136,6 @@ python run_matrix.py
 ### 首轮复现
 
 ```powershell
-python -m pip install -r requirements.txt
 python simulate.py --steps 25 --output results/smoke
 python simulate.py
 ```

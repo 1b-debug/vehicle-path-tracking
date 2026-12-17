@@ -1,3 +1,7 @@
 .venv/
 __pycache__/
 results/smoke/
+results/quick/
+results/reproduction/
+.ruff_cache/
+.pytest_cache/
