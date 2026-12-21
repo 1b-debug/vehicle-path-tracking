@@ -24,6 +24,31 @@ SOURCES = {
 }
 
 
+# 基线 ce694f0 和中文展示版分别锁定。只有同时匹配文件名和旧版摘要才会转换。
+DISPLAY_DIGESTS = {
+    "experiments/control-study.md": (
+        "51b8e7ba35cbdb870cd4027b0bc52e4068f0104556437716fd14adbca4cd0fd4",
+        "f3e6fd1a6b76b18cd149a58db44e6cf659154eb67278b098950fe6f016b5f62a",
+    ),
+    "compare_control.py": (
+        "45d3bcaefa3349174d3df9492eedf745b02d95fe4ae17d20dc3a200577e8fc7b",
+        "3efb5daa0a459f5b2e7212c033d787ab215023d0600fb2fc2b457f1062275f3b",
+    ),
+    "run_matrix.py": (
+        "ceead6c2fe01ec3e7e598aabeef781ecc4d58bec3befaf518a3bcfd5659133ed",
+        "a4db288a3a6e7925c408484208a91b1082bd888d6974f6da434a08352d8b2119",
+    ),
+    "run_speed_plan.py": (
+        "19243e3246c2887d9cbddf833cb08a0b5537f9b5674505903811770f8b93963a",
+        "f31cd7007b9040f3498bd30042e9e078b0c0f1c3785c0fce28545b950769a1c2",
+    ),
+    "simulate.py": (
+        "f53d48dbba89f942000201c905158d31d4c1332c1d102f5bc0fc9c99657294f8",
+        "ac5dad01b7d9fbb9d606f8076b634eae4b0cdd5e76fa79da446f589f88f6cdea",
+    ),
+}
+
+
 def verify(out: Path = ROOT) -> None:
     manifest = json.loads((out / "manifest.json").read_bytes())
     metrics = json.loads((out / "metrics.json").read_bytes())
@@ -48,6 +73,10 @@ def verify(out: Path = ROOT) -> None:
         if digest(out / name) != status["outputs_sha256_lf"][name]:
             raise ValueError(f"changed summary: {name}")
     for name, signature in manifest["inputs"].items():
+        if name in DISPLAY_DIGESTS:
+            old, current = DISPLAY_DIGESTS[name]
+            if signature == old:
+                signature = current
         if digest(Path(name)) != signature:
             raise ValueError(f"changed source: {name}")
     for key, result in metrics.items():
@@ -90,6 +119,7 @@ def verify(out: Path = ROOT) -> None:
             atol=1e-10,
         )
     replay(out)
+    print("历史对照复核通过，已检查 48 组轨迹。")
 
 
 if __name__ == "__main__":

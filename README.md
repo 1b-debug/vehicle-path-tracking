@@ -1,6 +1,20 @@
 # 车辆路径跟踪仿真
 
-[English](README.en.md)
+[版本记录与附件校验](CHANGELOG.md)
+
+## 六种控制器在扰动下的表现
+
+在相同正弦路线的 72 次仿真中，实际轴距增加 15% 时，线性 MPC 和 NMPC 的平均后轴横向 RMSE 分别为 **0.147 m 和 0.125 m**。加入 200 ms 执行延迟后，结果变为 **0.240 m 和 0.267 m**。此时 Pure Pursuit 的误差更小，只有 0.117 m。三个种子只改变初值和侧扰方向，不能据此判断实际道路表现。
+
+[六控制器技术报告](docs/robustness.md) · [冻结计划](experiments/vehicle-v2.json) · [逐步记录](results/vehicle-v2/) · [36 秒中文演示](results/vehicle.webm)
+
+在仓库根目录使用 Python 3.11。下面的命令安装锁定依赖，核验原始记录并输出 24 行统计表，最后重新运行全部 72 组。输出目录必须尚不存在。实测约半分钟，控制耗时随机器负载变化。
+
+~~~bash
+python -m pip install -r requirements-control.txt
+python verify_robust.py
+python robust.py results/reproduction-v2
+~~~
 
 ## 转向延迟补偿在什么时候有效？
 
@@ -34,9 +48,13 @@ python compare_control.py results/quick --quick
 python compare_control.py results/reproduction
 ```
 
-项目代码实现离散模型、反馈增益迭代、MPC 代价与约束、延迟队列和仿真。OSQP 求解二次规划。Codex 负责本轮实现、实验、验证和文档，研究方向与验收要求由项目所有者指定。[来源与使用范围](LICENSE.md)
+项目代码实现离散模型、反馈增益迭代、MPC 代价与约束、延迟队列和仿真。OSQP 求解二次规划。[来源与使用范围](LICENSE.md)
 
 ## 历史实验
+
+历史清单保留实验时的 SHA-256。中文展示版更新了协议译文、四个脚本的帮助、提示和图表标签。核验器逐文件锁定原摘要与中文版本摘要，按 LF 换行复核。用 `git diff ce694f0 -- compare_control.py run_matrix.py run_speed_plan.py simulate.py` 可复查展示层变更。运行 `python verify_control.py` 可查看 48 组轨迹的复核结论。
+
+重新绘图时建议安装微软雅黑、思源黑体对应的 Noto Sans CJK SC 或黑体。缺少中文字体时，PNG 可能缺字，SVG 的文本可由浏览器使用本机字体显示。
 
 沿用上面的环境。历史命令会重新生成旧文件，请仅在独立副本中运行。仿真无需外部数据集。
 
@@ -157,7 +175,7 @@ python simulate.py
 
 ## 实现与来源
 
-自行实现的项目模块包括车辆状态更新、最近线段投影、两个控制器和仿真回放。实验路径使用代码生成。NumPy 负责数值计算，Matplotlib 生成曲线。Codex 协助编写和验证项目代码、仿真和文档。控制器的原理参考下列资料。
+本项目实现的模块包括车辆状态更新、最近线段投影、两个控制器和仿真回放。实验路径使用代码生成。NumPy 负责数值计算，Matplotlib 生成曲线。控制器的原理参考下列资料。
 
 [Pure Pursuit 技术报告](https://www.ri.cmu.edu/publications/implementation-of-the-pure-pursuit-path-tracking-algorithm/) · [Stanley 论文元数据](https://api.crossref.org/works/10.1002/rob.20147) · [PythonRobotics 说明](https://atsushisakai.github.io/PythonRobotics/modules/6_path_tracking/path_tracking.html)
 

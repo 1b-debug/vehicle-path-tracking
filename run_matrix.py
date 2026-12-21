@@ -1,4 +1,4 @@
-"""Isolate path curvature, speed and steering delay in the bicycle simulation."""
+"""在单轨模型中分别考察路径曲率、车速与转向延迟。"""
 
 from argparse import ArgumentParser
 from collections import deque
@@ -17,7 +17,7 @@ class SteeringDelay:
     def __init__(self, seconds):
         samples = round(seconds / DT)
         if seconds < 0 or not np.isclose(samples * DT, seconds):
-            raise ValueError('Delay must be a nonnegative multiple of the simulation step')
+            raise ValueError('延迟须为仿真步长的非负整数倍')
         self.pending = deque([0.0] * samples)
 
     def step(self, command):
@@ -65,7 +65,7 @@ def forward_samples(history, grid):
     first_crossing = np.r_[True, progress[1:] > np.maximum.accumulate(progress[:-1])]
     forward = history[first_crossing]
     if not (forward[0, 5] <= grid[0] < grid[-1] <= forward[-1, 5]):
-        raise RuntimeError(f'Trajectory did not cover the evaluation section: {forward[-1, 5]:.2f} m')
+        raise RuntimeError(f'轨迹未覆盖评测段，末端弧长为 {forward[-1, 5]:.2f} m')
     return forward
 
 
@@ -101,8 +101,9 @@ def charts(output, scenarios, sampled, grid, delay_names):
     fig, axes = plt.subplots(2, 2, figsize=(9.8, 6), sharex=True, sharey=True, layout='constrained')
     for axis, key in zip(axes.flat, main_names):
         x = scenarios[key]
-        axis.set(title=f"{x['speed_m_s']:g} m/s · {x['curvature']} curvature", xlabel='Reference arc length (m)',
-                 ylabel='Rear-axle error (m)')
+        bend = {'high': '急弯', 'low': '缓弯'}.get(x['curvature'], x['curvature'])
+        axis.set(title=f"{x['speed_m_s']:g} m/s · {bend}", xlabel='参考弧长 (m)',
+                 ylabel='后轴误差 (m)')
         for name, (error, _) in sampled[key].items():
             axis.plot(grid, error, color=COLORS[name], label=name)
         axis.axhline(0, color='#919da4', linewidth=0.8)
@@ -114,8 +115,8 @@ def charts(output, scenarios, sampled, grid, delay_names):
     fig, axes = plt.subplots(len(delay_names), 2, figsize=(10, 7.5), sharex=True, layout='constrained')
     for (left, right), key in zip(axes, delay_names):
         delay = scenarios[key]['steering_delay_s']
-        left.set(title=f'{delay:g} s delay · lateral error', ylabel='Error (m)')
-        right.set(title=f'{delay:g} s delay · applied steering', ylabel='Steer (deg)', ylim=(-32, 32))
+        left.set(title=f'{delay:g} s 延迟 · 横向误差', ylabel='误差 (m)')
+        right.set(title=f'{delay:g} s 延迟 · 执行转角', ylabel='转角 (°)', ylim=(-32, 32))
         for method, (error, steer) in sampled[key].items():
             left.plot(grid, error, color=COLORS[method], label=method)
             right.plot(grid, steer, color=COLORS[method], label=method)
@@ -125,7 +126,7 @@ def charts(output, scenarios, sampled, grid, delay_names):
             axis.grid(alpha=0.20)
     axes[0, 0].legend(loc='lower right')
     for axis in axes[-1]:
-        axis.set_xlabel('Reference arc length (m)')
+        axis.set_xlabel('参考弧长 (m)')
     fig.savefig(output / 'delay.svg', metadata={'Date': None})
     plt.close(fig)
 
@@ -152,7 +153,7 @@ def build_matrix(config):
         peak_stations = (np.arange(-20, 21) + 0.5) * np.pi / frequency
         section_x = path.at(start)[0], path.at(end)[0]
         if not np.any((peak_stations >= section_x[0]) & (peak_stations <= section_x[1])):
-            raise RuntimeError('Evaluation section does not include the configured peak reference curvature')
+            raise RuntimeError('评测段未包含配置的参考曲率峰值')
         scores, curves[key] = {}, {}
         for name, track in tracks.items():
             score, error, steer = measure(track, grid, config['oscillation_min_excursion_deg'])
@@ -193,7 +194,7 @@ def main():
                 writer.writerows((key, method, *row) for row in track.round(6))
     write_replay(replay, args.output / 'replay.html', labels)
     charts(args.output, report['scenarios'], curves, grid, delay_names)
-    print(f"Compared {len(report['scenarios'])} cases on {len(grid)} shared reference stations.")
+    print(f"已在 {len(grid)} 个共同参考点上比较 {len(report['scenarios'])} 种工况。")
 
 
 if __name__ == '__main__':

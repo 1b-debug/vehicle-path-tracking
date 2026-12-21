@@ -748,9 +748,7 @@ z
      </g>
     </g>
     <g id="text_11">
-     <!-- Rear-axle RMSE (m) -->
-     <g transform="translate(10.598677 185.350078) rotate(-90) scale(0.1 -0.1)">
-      <defs>
+     <defs>
        <path id="DejaVuSans-10" d="M 313 2009
 L 1997 2009
 L 1997 1497
@@ -844,26 +842,7 @@ Q 1338 2731 1133 3434
 Q 928 4138 513 4856
 z
 " transform="scale(0.015625)"/>
-      </defs>
-      <use xlink:href="#DejaVuSans-35"/>
-      <use xlink:href="#DejaVuSans-48" transform="translate(65 0)"/>
-      <use xlink:href="#DejaVuSans-44" transform="translate(126.53125 0)"/>
-      <use xlink:href="#DejaVuSans-55" transform="translate(187.8125 0)"/>
-      <use xlink:href="#DejaVuSans-10" transform="translate(222.53125 0)"/>
-      <use xlink:href="#DejaVuSans-44" transform="translate(258.609375 0)"/>
-      <use xlink:href="#DejaVuSans-5b" transform="translate(319.890625 0)"/>
-      <use xlink:href="#DejaVuSans-4f" transform="translate(379.078125 0)"/>
-      <use xlink:href="#DejaVuSans-48" transform="translate(406.859375 0)"/>
-      <use xlink:href="#DejaVuSans-3" transform="translate(468.390625 0)"/>
-      <use xlink:href="#DejaVuSans-35" transform="translate(500.171875 0)"/>
-      <use xlink:href="#DejaVuSans-30" transform="translate(569.65625 0)"/>
-      <use xlink:href="#DejaVuSans-36" transform="translate(655.9375 0)"/>
-      <use xlink:href="#DejaVuSans-28" transform="translate(719.421875 0)"/>
-      <use xlink:href="#DejaVuSans-3" transform="translate(782.609375 0)"/>
-      <use xlink:href="#DejaVuSans-b" transform="translate(814.390625 0)"/>
-      <use xlink:href="#DejaVuSans-50" transform="translate(853.40625 0)"/>
-      <use xlink:href="#DejaVuSans-c" transform="translate(950.8125 0)"/>
-     </g>
+      </defs><text transform="translate(10.598677 185.350078) rotate(-90)" font-size="9.60" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">后轴 RMSE (m)</text>
     </g>
    </g>
    <g id="patch_11">
@@ -1095,9 +1074,7 @@ z
     </g>
    </g>
    <g id="text_20">
-    <!-- 0.20 s steering delay -->
-    <g transform="translate(46.266646 12.118365) scale(0.12 -0.12)">
-     <defs>
+    <defs>
       <path id="DejaVuSans-4a" d="M 2906 1791
 Q 2906 2416 2648 2759
 Q 2391 3103 1925 3103
@@ -1158,29 +1135,7 @@ Q 1469 3103 1208 2742
 Q 947 2381 947 1747
 z
 " transform="scale(0.015625)"/>
-     </defs>
-     <use xlink:href="#DejaVuSans-13"/>
-     <use xlink:href="#DejaVuSans-11" transform="translate(63.625 0)"/>
-     <use xlink:href="#DejaVuSans-15" transform="translate(95.40625 0)"/>
-     <use xlink:href="#DejaVuSans-13" transform="translate(159.03125 0)"/>
-     <use xlink:href="#DejaVuSans-3" transform="translate(222.65625 0)"/>
-     <use xlink:href="#DejaVuSans-56" transform="translate(254.4375 0)"/>
-     <use xlink:href="#DejaVuSans-3" transform="translate(306.53125 0)"/>
-     <use xlink:href="#DejaVuSans-56" transform="translate(338.3125 0)"/>
-     <use xlink:href="#DejaVuSans-57" transform="translate(390.40625 0)"/>
-     <use xlink:href="#DejaVuSans-48" transform="translate(429.609375 0)"/>
-     <use xlink:href="#DejaVuSans-48" transform="translate(491.140625 0)"/>
-     <use xlink:href="#DejaVuSans-55" transform="translate(552.671875 0)"/>
-     <use xlink:href="#DejaVuSans-4c" transform="translate(593.78125 0)"/>
-     <use xlink:href="#DejaVuSans-51" transform="translate(621.5625 0)"/>
-     <use xlink:href="#DejaVuSans-4a" transform="translate(684.9375 0)"/>
-     <use xlink:href="#DejaVuSans-3" transform="translate(748.421875 0)"/>
-     <use xlink:href="#DejaVuSans-47" transform="translate(780.203125 0)"/>
-     <use xlink:href="#DejaVuSans-48" transform="translate(843.6875 0)"/>
-     <use xlink:href="#DejaVuSans-4f" transform="translate(905.21875 0)"/>
-     <use xlink:href="#DejaVuSans-44" transform="translate(933 0)"/>
-     <use xlink:href="#DejaVuSans-5c" transform="translate(994.28125 0)"/>
-    </g>
+     </defs><text transform="translate(46.266646 12.118365)" font-size="11.52" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">0.20 s 转向延迟</text>
    </g>
   </g>
   <g id="axes_2">
@@ -1438,27 +1393,7 @@ z
      </g>
     </g>
     <g id="text_32">
-     <!-- Rear-axle RMSE (m) -->
-     <g transform="translate(374.379687 185.350078) rotate(-90) scale(0.1 -0.1)">
-      <use xlink:href="#DejaVuSans-35"/>
-      <use xlink:href="#DejaVuSans-48" transform="translate(65 0)"/>
-      <use xlink:href="#DejaVuSans-44" transform="translate(126.53125 0)"/>
-      <use xlink:href="#DejaVuSans-55" transform="translate(187.8125 0)"/>
-      <use xlink:href="#DejaVuSans-10" transform="translate(222.53125 0)"/>
-      <use xlink:href="#DejaVuSans-44" transform="translate(258.609375 0)"/>
-      <use xlink:href="#DejaVuSans-5b" transform="translate(319.890625 0)"/>
-      <use xlink:href="#DejaVuSans-4f" transform="translate(379.078125 0)"/>
-      <use xlink:href="#DejaVuSans-48" transform="translate(406.859375 0)"/>
-      <use xlink:href="#DejaVuSans-3" transform="translate(468.390625 0)"/>
-      <use xlink:href="#DejaVuSans-35" transform="translate(500.171875 0)"/>
-      <use xlink:href="#DejaVuSans-30" transform="translate(569.65625 0)"/>
-      <use xlink:href="#DejaVuSans-36" transform="translate(655.9375 0)"/>
-      <use xlink:href="#DejaVuSans-28" transform="translate(719.421875 0)"/>
-      <use xlink:href="#DejaVuSans-3" transform="translate(782.609375 0)"/>
-      <use xlink:href="#DejaVuSans-b" transform="translate(814.390625 0)"/>
-      <use xlink:href="#DejaVuSans-50" transform="translate(853.40625 0)"/>
-      <use xlink:href="#DejaVuSans-c" transform="translate(950.8125 0)"/>
-     </g>
+     <text transform="translate(374.379687 185.350078) rotate(-90)" font-size="9.60" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">后轴 RMSE (m)</text>
     </g>
    </g>
    <g id="patch_22">
@@ -1584,30 +1519,7 @@ z
     </g>
    </g>
    <g id="text_41">
-    <!-- 0.40 s steering delay -->
-    <g transform="translate(403.685156 12.118365) scale(0.12 -0.12)">
-     <use xlink:href="#DejaVuSans-13"/>
-     <use xlink:href="#DejaVuSans-11" transform="translate(63.625 0)"/>
-     <use xlink:href="#DejaVuSans-17" transform="translate(95.40625 0)"/>
-     <use xlink:href="#DejaVuSans-13" transform="translate(159.03125 0)"/>
-     <use xlink:href="#DejaVuSans-3" transform="translate(222.65625 0)"/>
-     <use xlink:href="#DejaVuSans-56" transform="translate(254.4375 0)"/>
-     <use xlink:href="#DejaVuSans-3" transform="translate(306.53125 0)"/>
-     <use xlink:href="#DejaVuSans-56" transform="translate(338.3125 0)"/>
-     <use xlink:href="#DejaVuSans-57" transform="translate(390.40625 0)"/>
-     <use xlink:href="#DejaVuSans-48" transform="translate(429.609375 0)"/>
-     <use xlink:href="#DejaVuSans-48" transform="translate(491.140625 0)"/>
-     <use xlink:href="#DejaVuSans-55" transform="translate(552.671875 0)"/>
-     <use xlink:href="#DejaVuSans-4c" transform="translate(593.78125 0)"/>
-     <use xlink:href="#DejaVuSans-51" transform="translate(621.5625 0)"/>
-     <use xlink:href="#DejaVuSans-4a" transform="translate(684.9375 0)"/>
-     <use xlink:href="#DejaVuSans-3" transform="translate(748.421875 0)"/>
-     <use xlink:href="#DejaVuSans-47" transform="translate(780.203125 0)"/>
-     <use xlink:href="#DejaVuSans-48" transform="translate(843.6875 0)"/>
-     <use xlink:href="#DejaVuSans-4f" transform="translate(905.21875 0)"/>
-     <use xlink:href="#DejaVuSans-44" transform="translate(933 0)"/>
-     <use xlink:href="#DejaVuSans-5c" transform="translate(994.28125 0)"/>
-    </g>
+    <text transform="translate(403.685156 12.118365)" font-size="11.52" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">0.40 s 转向延迟</text>
    </g>
    <g id="legend_1">
     <g id="patch_24">
@@ -1619,9 +1531,7 @@ z
 " style="fill: #245477"/>
     </g>
     <g id="text_42">
-     <!-- Uncompensated -->
-     <g transform="translate(440.685156 34.716803) scale(0.1 -0.1)">
-      <defs>
+     <defs>
        <path id="DejaVuSans-38" d="M 556 4666
 L 1191 4666
 L 1191 1831
@@ -1707,21 +1617,7 @@ Q 2594 391 2855 752
 Q 3116 1113 3116 1747
 z
 " transform="scale(0.015625)"/>
-      </defs>
-      <use xlink:href="#DejaVuSans-38"/>
-      <use xlink:href="#DejaVuSans-51" transform="translate(73.1875 0)"/>
-      <use xlink:href="#DejaVuSans-46" transform="translate(136.5625 0)"/>
-      <use xlink:href="#DejaVuSans-52" transform="translate(191.546875 0)"/>
-      <use xlink:href="#DejaVuSans-50" transform="translate(252.734375 0)"/>
-      <use xlink:href="#DejaVuSans-53" transform="translate(350.140625 0)"/>
-      <use xlink:href="#DejaVuSans-48" transform="translate(413.625 0)"/>
-      <use xlink:href="#DejaVuSans-51" transform="translate(475.15625 0)"/>
-      <use xlink:href="#DejaVuSans-56" transform="translate(538.53125 0)"/>
-      <use xlink:href="#DejaVuSans-44" transform="translate(590.625 0)"/>
-      <use xlink:href="#DejaVuSans-57" transform="translate(651.90625 0)"/>
-      <use xlink:href="#DejaVuSans-48" transform="translate(691.109375 0)"/>
-      <use xlink:href="#DejaVuSans-47" transform="translate(752.640625 0)"/>
-     </g>
+      </defs><text transform="translate(440.685156 34.716803)" font-size="9.60" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">未补偿</text>
     </g>
     <g id="patch_25">
      <path d="M 412.685156 49.717584
@@ -1732,25 +1628,7 @@ z
 " style="fill: #c64c23"/>
     </g>
     <g id="text_43">
-     <!-- Queue prediction -->
-     <g transform="translate(440.685156 49.717584) scale(0.1 -0.1)">
-      <use xlink:href="#DejaVuSans-34"/>
-      <use xlink:href="#DejaVuSans-58" transform="translate(78.71875 0)"/>
-      <use xlink:href="#DejaVuSans-48" transform="translate(142.09375 0)"/>
-      <use xlink:href="#DejaVuSans-58" transform="translate(203.625 0)"/>
-      <use xlink:href="#DejaVuSans-48" transform="translate(267 0)"/>
-      <use xlink:href="#DejaVuSans-3" transform="translate(328.53125 0)"/>
-      <use xlink:href="#DejaVuSans-53" transform="translate(360.3125 0)"/>
-      <use xlink:href="#DejaVuSans-55" transform="translate(423.796875 0)"/>
-      <use xlink:href="#DejaVuSans-48" transform="translate(462.703125 0)"/>
-      <use xlink:href="#DejaVuSans-47" transform="translate(524.234375 0)"/>
-      <use xlink:href="#DejaVuSans-4c" transform="translate(587.71875 0)"/>
-      <use xlink:href="#DejaVuSans-46" transform="translate(615.5 0)"/>
-      <use xlink:href="#DejaVuSans-57" transform="translate(670.484375 0)"/>
-      <use xlink:href="#DejaVuSans-4c" transform="translate(709.6875 0)"/>
-      <use xlink:href="#DejaVuSans-52" transform="translate(737.46875 0)"/>
-      <use xlink:href="#DejaVuSans-51" transform="translate(798.65625 0)"/>
-     </g>
+     <text transform="translate(440.685156 49.717584)" font-size="9.60" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">队列预测</text>
     </g>
    </g>
   </g>

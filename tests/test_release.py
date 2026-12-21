@@ -40,7 +40,7 @@ def test_spatial_rmse():
 def test_readme_tables_and_links():
     metrics = json.loads((ROOT / "metrics.json").read_bytes())
     commands = []
-    for name in ("README.md", "README.en.md"):
+    for name in ("README.md",):
         text = Path(name).read_text(encoding="utf8")
         commands.append(re.findall(r"^python .*", text, re.M))
         for url in re.findall(r"\]\(([^)]+)\)", text):
@@ -61,4 +61,4 @@ def test_readme_tables_and_links():
             expected += [round(100 * r["steer_saturation_fraction"], 1) for r in pair]
             expected += [round(v, 3) for v in pair[1]["command_ms_p50_p95"]]
             assert actual == expected
-    assert commands[0] == commands[1] and len(commands[0]) == 11
+    assert len(commands[0]) == 14 and "python verify_robust.py" in commands[0]

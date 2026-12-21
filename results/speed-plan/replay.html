@@ -70,7 +70,7 @@ function render() {
     ctx.arc(...screen(current[1], current[2]), 5, 0, 2 * Math.PI);
     ctx.fill();
     const speed = current.length > 5 ? `    速度 ${current[5].toFixed(2)} m/s` : '';
-    lines.push(`${name}    横向误差 ${current[3].toFixed(2)} m    转角 ${current[4].toFixed(1)}°${speed}`);
+    lines.push(`${({'Constant speed':'恒速','Curvature plan':'曲率规划'})[name] || name}    横向误差 ${current[3].toFixed(2)} m    转角 ${current[4].toFixed(1)}°${speed}`);
   });
   readout.textContent = `${longestRun()[index][0].toFixed(1)} s    灰色虚线为参考路径\n${lines.join('\n')}`;
 }
