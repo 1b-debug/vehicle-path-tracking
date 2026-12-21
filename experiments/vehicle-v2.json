@@ -1,0 +1,36 @@
+{
+  "id": "vehicle-v2",
+  "base": "ce694f03db3769e6601bac426ca8e96309b61b7b",
+  "inputs_lf": "见 pilot 的四个输入，robust.py 7ca71bde2ab00f433f6bb380a9d1741d9e10ce0389ee25826a7d417ef1ecd145，依赖 requirements-control.txt",
+  "environment": "Windows x64 i7-14650HX Python 3.11.7 单线程 BLAS",
+  "pilot": "正常种子 1,2 共 12 组 4.57 s 440 KiB，重测子进程峰值 47972 KiB；各方法横向 RMSE 样本方差约 7.94e-8 至 7.94e-5 m²。正式组不调参。",
+  "hypothesis": "轴距失配时 NMPC 相比线性 MPC 的平均配对横向 RMSE 降低至少 0.01 m（厘米级），双方全完成，平均配对通过时间增幅不超过 5%，各组命令 P95 不超过 50 ms。其他比较描述性。",
+  "primary": "后轴横向 RMSE，8 至 72 m 首次前进 0.1 m 等距插值",
+  "secondary": "完成率、最大横向误差、航向 RMSE、实际转角平均绝对变化率、饱和率、全命令 P95 及超 50 ms 比例、回退数、通过时间",
+  "methods": [
+    "pid",
+    "pp",
+    "stanley",
+    "lqr",
+    "mpc",
+    "nmpc"
+  ],
+  "cases": [
+    "normal",
+    "lag",
+    "gust",
+    "mismatch"
+  ],
+  "route": "y=3.6 sin(0.2x)，7.5 m/s，dt=0.05 s，限幅 ±27°。种子共享 y=-0.75±0.15 m 及航向切向±0.05 rad。单因素分别为无补偿 4 步队列，3 至 4 s 世界 y 方向 ±0.8 m/s，实际轴距 2.7×1.15 m。",
+  "seeds": [
+    41,
+    42,
+    43
+  ],
+  "repeats": 1,
+  "timeout_sim_s": 20,
+  "retries": 0,
+  "budget_s": 600,
+  "budget_MiB": 32,
+  "stop": "72 m 弧长即完成，不要求停车，无障碍物；超时或异常仍计入 72 个分母，未完成不插补。仅按种子配对描述，不能外推。"
+}

@@ -1,4 +1,4 @@
-"""Run paired path-tracking experiments and generate plots and an HTML replay."""
+"""成对运行路径跟踪仿真，生成对比图与网页回放。"""
 
 from argparse import ArgumentParser
 import csv
@@ -14,6 +14,8 @@ import numpy as np
 from control import Path, Vehicle, clip_steering, pure_pursuit, stanley
 
 
+plt.rcParams.update({'font.sans-serif': ['Microsoft YaHei', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans'],
+                     'svg.fonttype': 'none', 'axes.unicode_minus': False})
 DT = 0.05
 WHEELBASE = 2.7
 STEER_LIMIT = radians(27)
@@ -64,15 +66,15 @@ def plot_comparison(runs, file):
         path_axis, error_axis, steer_axis = axes[row]
         end = max(track[:, 1].max() for track in trajectories.values()) + 5
         visible = path.xy[:, 0] <= end
-        path_axis.plot(path.xy[visible, 0], path.xy[visible, 1], '--', color='#4c5964', label='Reference')
+        path_axis.plot(path.xy[visible, 0], path.xy[visible, 1], '--', color='#4c5964', label='参考线')
         for name, history in trajectories.items():
             opts = {'color': COLORS[name], 'label': name}
             path_axis.plot(history[:, 1], history[:, 2], **opts)
             error_axis.plot(history[:, 0], history[:, 3], **opts)
             steer_axis.plot(history[:, 0], history[:, 4], **opts)
-        path_axis.set(title=f'{scenario}: paths', xlabel='x (m)', ylabel='y (m)')
-        error_axis.set(title='Rear axle error', xlabel='Time (s)', ylabel='Signed error (m)')
-        steer_axis.set(title='Applied steering', xlabel='Time (s)', ylabel='Steering (deg)')
+        path_axis.set(title={'nominal': '常规弯道轨迹', 'tight_fast': '高速急弯轨迹'}.get(scenario, scenario), xlabel='x (m)', ylabel='y (m)')
+        error_axis.set(title='后轴误差', xlabel='时间 (s)', ylabel='有符号误差 (m)')
+        steer_axis.set(title='执行转角', xlabel='时间 (s)', ylabel='转角 (°)')
         for limit in (-degrees(STEER_LIMIT), degrees(STEER_LIMIT)):
             steer_axis.axhline(limit, ls=':', color='#78838c', lw=0.8)
         for axis in axes[row]:
@@ -110,10 +112,10 @@ def write_replay(runs, output, labels=None):
 def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument('--output', type=FilePath, default=FilePath('results'))
-    parser.add_argument('--steps', type=int, help='Limit each scenario for a smoke run')
+    parser.add_argument('--steps', type=int, help='快速检查时限制每个场景的采样步数')
     args = parser.parse_args()
     if args.steps is not None and args.steps < 2:
-        parser.error('--steps requires at least 2 simulation samples')
+        parser.error('--steps 至少需要 2 个仿真采样点')
     args.output.mkdir(parents=True, exist_ok=True)
     report = {'dt_s': DT, 'wheelbase_m': WHEELBASE, 'steering_limit_deg': degrees(STEER_LIMIT), 'scenarios': {}}
     runs = {}

@@ -1,4 +1,4 @@
-"""Compare constant and curvature-planned speed with the same lateral controller."""
+"""保持横向控制器不变，对比恒速与基于曲率的速度规划。"""
 
 from argparse import ArgumentParser
 import csv
@@ -51,20 +51,20 @@ def run(path, curvature, speed, config, delay, planned):
 def plot(output, cases, grid, limit, cap, curvature):
     fig, axes = plt.subplots(len(cases), 4, figsize=(12.5, 8.0), sharex=True, squeeze=False, layout='constrained')
     for (delay, series), row in zip(cases.items(), axes):
-        for label, y in zip(('Speed (m/s)', 'Curvature (1/m)', 'Applied steer (deg)', 'Rear-axle error (m)'), row):
+        for label, y in zip(('车速 (m/s)', '曲率 (1/m)', '执行转角 (°)', '后轴误差 (m)'), row):
             y.set_ylabel(label)
             y.grid(alpha=0.2)
-        row[0].set_title(f'{delay:g} s steering delay', loc='left')
-        row[0].plot(grid, cap, ':', color='#65747d', label='Curvature speed cap')
+        row[0].set_title(f'{delay:g} s 转向延迟', loc='left')
+        row[0].plot(grid, cap, ':', color='#65747d', label='曲率限速')
         row[1].plot(grid, curvature, color='#65747d')
         for value in (-limit, limit):
             row[2].axhline(value, ls=':', color='#65747d', lw=0.8)
         for method, (velocity, steering, error) in series.items():
             for axis, values in zip((row[0], row[2], row[3]), (velocity, steering, error)):
-                axis.plot(grid, values, color=COLORS[method], label=method)
+                axis.plot(grid, values, color=COLORS[method], label='曲率规划' if METHODS[method] else '恒速')
     axes[0, 0].legend(fontsize=7, loc='lower right')
     for axis in axes[-1, :]:
-        axis.set_xlabel('Reference arc length (m)')
+        axis.set_xlabel('参考弧长 (m)')
     fig.savefig(output, metadata={'Date': None})
     plt.close(fig)
 
@@ -85,7 +85,7 @@ def main():
     radius = 1 / (amplitude * frequency**2)
     vehicle_radius = WHEELBASE / tan(STEER_LIMIT)
     if radius < vehicle_radius:
-        raise ValueError('The reference path violates the vehicle steering radius')
+        raise ValueError('参考路径的弯曲半径小于车辆最小转弯半径')
     speed, cap = plan_speed(path.arc, curvature, config['speed_limit_m_s'], config['reference_lateral_acceleration_m_s2'],
                             config['acceleration_limit_m_s2'], config['deceleration_limit_m_s2'],
                             config['constant_and_initial_speed_m_s'])
@@ -132,7 +132,7 @@ def main():
     _, previous, previous_labels, _, _, _ = build_matrix(json.loads(args.matrix.read_bytes()))
     write_replay_data({**replay_data(replay, labels, speed_column=8), **replay_data(previous, previous_labels)},
                       args.output / 'replay.html')
-    print(f'Compared {len(scenarios)} steering delay settings across {len(grid)} shared path stations.')
+    print(f'已在 {len(grid)} 个共同路径点上比较 {len(scenarios)} 种转向延迟。')
 
 
 if __name__ == '__main__':

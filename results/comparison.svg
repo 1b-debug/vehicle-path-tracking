@@ -878,9 +878,7 @@ L 253.577885 18.118365
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_14">
-    <!-- nominal: paths -->
-    <g transform="translate(101.173594 12.118365) scale(0.12 -0.12)">
-     <defs>
+    <defs>
       <path id="DejaVuSans-6e" d="M 3513 2113 
 L 3513 0 
 L 2938 0 
@@ -1084,22 +1082,7 @@ Q 2034 3584 2315 3537
 Q 2597 3491 2834 3397 
 z
 " transform="scale(0.015625)"/>
-     </defs>
-     <use xlink:href="#DejaVuSans-6e"/>
-     <use xlink:href="#DejaVuSans-6f" transform="translate(63.378906 0)"/>
-     <use xlink:href="#DejaVuSans-6d" transform="translate(124.560547 0)"/>
-     <use xlink:href="#DejaVuSans-69" transform="translate(221.972656 0)"/>
-     <use xlink:href="#DejaVuSans-6e" transform="translate(249.755859 0)"/>
-     <use xlink:href="#DejaVuSans-61" transform="translate(313.134766 0)"/>
-     <use xlink:href="#DejaVuSans-6c" transform="translate(374.414062 0)"/>
-     <use xlink:href="#DejaVuSans-3a" transform="translate(402.197266 0)"/>
-     <use xlink:href="#DejaVuSans-20" transform="translate(435.888672 0)"/>
-     <use xlink:href="#DejaVuSans-70" transform="translate(467.675781 0)"/>
-     <use xlink:href="#DejaVuSans-61" transform="translate(531.152344 0)"/>
-     <use xlink:href="#DejaVuSans-74" transform="translate(592.431641 0)"/>
-     <use xlink:href="#DejaVuSans-68" transform="translate(631.640625 0)"/>
-     <use xlink:href="#DejaVuSans-73" transform="translate(695.019531 0)"/>
-    </g>
+     </defs><text transform="translate(101.173594 12.118365)" font-size="11.52" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">常规弯道轨迹</text>
    </g>
    <g id="legend_1">
     <g id="patch_7">
@@ -1122,9 +1105,7 @@ L 61.620553 136.69476
 " style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #4c5964; stroke-width: 1.5"/>
     </g>
     <g id="text_15">
-     <!-- Reference -->
-     <g transform="translate(68.020553 139.49476) scale(0.08 -0.08)">
-      <defs>
+     <defs>
        <path id="DejaVuSans-52" d="M 2841 2188 
 Q 3044 2119 3236 1894 
 Q 3428 1669 3622 1275 
@@ -1237,17 +1218,7 @@ Q 2378 3584 2631 3529
 Q 2884 3475 3122 3366 
 z
 " transform="scale(0.015625)"/>
-      </defs>
-      <use xlink:href="#DejaVuSans-52"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(64.982422 0)"/>
-      <use xlink:href="#DejaVuSans-66" transform="translate(126.505859 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(161.710938 0)"/>
-      <use xlink:href="#DejaVuSans-72" transform="translate(223.234375 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(262.097656 0)"/>
-      <use xlink:href="#DejaVuSans-6e" transform="translate(323.621094 0)"/>
-      <use xlink:href="#DejaVuSans-63" transform="translate(387 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(441.980469 0)"/>
-     </g>
+      </defs><text transform="translate(68.020553 139.49476)" font-size="7.68" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">参考线</text>
     </g>
     <g id="line2d_27">
      <path d="M 45.620553 148.43726 
@@ -1501,9 +1472,7 @@ L 516.279256 18.118365
      </g>
     </g>
     <g id="text_23">
-     <!-- Time (s) -->
-     <g transform="translate(398.151563 200.120073) scale(0.1 -0.1)">
-      <defs>
+     <defs>
        <path id="DejaVuSans-54" d="M -19 4666 
 L 3928 4666 
 L 3928 4134 
@@ -1515,16 +1484,7 @@ L -19 4134
 L -19 4666 
 z
 " transform="scale(0.015625)"/>
-      </defs>
-      <use xlink:href="#DejaVuSans-54"/>
-      <use xlink:href="#DejaVuSans-69" transform="translate(57.958984 0)"/>
-      <use xlink:href="#DejaVuSans-6d" transform="translate(85.742188 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(183.154297 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(244.677734 0)"/>
-      <use xlink:href="#DejaVuSans-28" transform="translate(276.464844 0)"/>
-      <use xlink:href="#DejaVuSans-73" transform="translate(315.478516 0)"/>
-      <use xlink:href="#DejaVuSans-29" transform="translate(367.578125 0)"/>
-     </g>
+      </defs><text transform="translate(398.151563 200.120073)" font-size="9.60" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">时间 (s)</text>
     </g>
    </g>
    <g id="matplotlib.axis_4">
@@ -1703,9 +1663,7 @@ L 526.059135 32.49201
      </g>
     </g>
     <g id="text_31">
-     <!-- Signed error (m) -->
-     <g transform="translate(267.176803 136.190313) rotate(-90) scale(0.1 -0.1)">
-      <defs>
+     <defs>
        <path id="DejaVuSans-67" d="M 2906 1791 
 Q 2906 2416 2648 2759 
 Q 2391 3103 1925 3103 
@@ -1766,24 +1724,7 @@ Q 1469 3103 1208 2742
 Q 947 2381 947 1747 
 z
 " transform="scale(0.015625)"/>
-      </defs>
-      <use xlink:href="#DejaVuSans-53"/>
-      <use xlink:href="#DejaVuSans-69" transform="translate(63.476562 0)"/>
-      <use xlink:href="#DejaVuSans-67" transform="translate(91.259766 0)"/>
-      <use xlink:href="#DejaVuSans-6e" transform="translate(154.736328 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(218.115234 0)"/>
-      <use xlink:href="#DejaVuSans-64" transform="translate(279.638672 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(343.115234 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(374.902344 0)"/>
-      <use xlink:href="#DejaVuSans-72" transform="translate(436.425781 0)"/>
-      <use xlink:href="#DejaVuSans-72" transform="translate(475.789062 0)"/>
-      <use xlink:href="#DejaVuSans-6f" transform="translate(514.652344 0)"/>
-      <use xlink:href="#DejaVuSans-72" transform="translate(575.833984 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(616.947266 0)"/>
-      <use xlink:href="#DejaVuSans-28" transform="translate(648.734375 0)"/>
-      <use xlink:href="#DejaVuSans-6d" transform="translate(687.748047 0)"/>
-      <use xlink:href="#DejaVuSans-29" transform="translate(785.160156 0)"/>
-     </g>
+      </defs><text transform="translate(267.176803 136.190313) rotate(-90)" font-size="9.60" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">有符号误差 (m)</text>
     </g>
    </g>
    <g id="line2d_53">
@@ -1923,24 +1864,7 @@ L 526.059135 18.118365
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_32">
-    <!-- Rear axle error -->
-    <g transform="translate(373.822656 12.118365) scale(0.12 -0.12)">
-     <use xlink:href="#DejaVuSans-52"/>
-     <use xlink:href="#DejaVuSans-65" transform="translate(64.982422 0)"/>
-     <use xlink:href="#DejaVuSans-61" transform="translate(126.505859 0)"/>
-     <use xlink:href="#DejaVuSans-72" transform="translate(187.785156 0)"/>
-     <use xlink:href="#DejaVuSans-20" transform="translate(228.898438 0)"/>
-     <use xlink:href="#DejaVuSans-61" transform="translate(260.685547 0)"/>
-     <use xlink:href="#DejaVuSans-78" transform="translate(321.964844 0)"/>
-     <use xlink:href="#DejaVuSans-6c" transform="translate(381.144531 0)"/>
-     <use xlink:href="#DejaVuSans-65" transform="translate(408.927734 0)"/>
-     <use xlink:href="#DejaVuSans-20" transform="translate(470.451172 0)"/>
-     <use xlink:href="#DejaVuSans-65" transform="translate(502.238281 0)"/>
-     <use xlink:href="#DejaVuSans-72" transform="translate(563.761719 0)"/>
-     <use xlink:href="#DejaVuSans-72" transform="translate(603.125 0)"/>
-     <use xlink:href="#DejaVuSans-6f" transform="translate(641.988281 0)"/>
-     <use xlink:href="#DejaVuSans-72" transform="translate(703.169922 0)"/>
-    </g>
+    <text transform="translate(373.822656 12.118365)" font-size="11.52" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">后轴误差</text>
    </g>
   </g>
   <g id="axes_3">
@@ -2047,17 +1971,7 @@ L 779.219881 18.118365
      </g>
     </g>
     <g id="text_38">
-     <!-- Time (s) -->
-     <g transform="translate(661.092187 200.120073) scale(0.1 -0.1)">
-      <use xlink:href="#DejaVuSans-54"/>
-      <use xlink:href="#DejaVuSans-69" transform="translate(57.958984 0)"/>
-      <use xlink:href="#DejaVuSans-6d" transform="translate(85.742188 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(183.154297 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(244.677734 0)"/>
-      <use xlink:href="#DejaVuSans-28" transform="translate(276.464844 0)"/>
-      <use xlink:href="#DejaVuSans-73" transform="translate(315.478516 0)"/>
-      <use xlink:href="#DejaVuSans-29" transform="translate(367.578125 0)"/>
-     </g>
+     <text transform="translate(661.092187 200.120073)" font-size="9.60" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">时间 (s)</text>
     </g>
    </g>
    <g id="matplotlib.axis_6">
@@ -2158,23 +2072,7 @@ L 788.99976 41.222426
      </g>
     </g>
     <g id="text_44">
-     <!-- Steering (deg) -->
-     <g transform="translate(539.658053 130.971563) rotate(-90) scale(0.1 -0.1)">
-      <use xlink:href="#DejaVuSans-53"/>
-      <use xlink:href="#DejaVuSans-74" transform="translate(63.476562 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(102.685547 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(164.208984 0)"/>
-      <use xlink:href="#DejaVuSans-72" transform="translate(225.732422 0)"/>
-      <use xlink:href="#DejaVuSans-69" transform="translate(266.845703 0)"/>
-      <use xlink:href="#DejaVuSans-6e" transform="translate(294.628906 0)"/>
-      <use xlink:href="#DejaVuSans-67" transform="translate(358.007812 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(421.484375 0)"/>
-      <use xlink:href="#DejaVuSans-28" transform="translate(453.271484 0)"/>
-      <use xlink:href="#DejaVuSans-64" transform="translate(492.285156 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(555.761719 0)"/>
-      <use xlink:href="#DejaVuSans-67" transform="translate(617.285156 0)"/>
-      <use xlink:href="#DejaVuSans-29" transform="translate(680.761719 0)"/>
-     </g>
+     <text transform="translate(539.658053 130.971563) rotate(-90)" font-size="9.60" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">转角 (°)</text>
     </g>
    </g>
    <g id="line2d_75">
@@ -2575,9 +2473,7 @@ L 788.99976 18.118365
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_45">
-    <!-- Applied steering -->
-    <g transform="translate(632.350469 12.118365) scale(0.12 -0.12)">
-     <defs>
+    <defs>
       <path id="DejaVuSans-41" d="M 2188 4044 
 L 1331 1722 
 L 3047 1722 
@@ -2594,24 +2490,7 @@ L 50 0
 L 1831 4666 
 z
 " transform="scale(0.015625)"/>
-     </defs>
-     <use xlink:href="#DejaVuSans-41"/>
-     <use xlink:href="#DejaVuSans-70" transform="translate(68.408203 0)"/>
-     <use xlink:href="#DejaVuSans-70" transform="translate(131.884766 0)"/>
-     <use xlink:href="#DejaVuSans-6c" transform="translate(195.361328 0)"/>
-     <use xlink:href="#DejaVuSans-69" transform="translate(223.144531 0)"/>
-     <use xlink:href="#DejaVuSans-65" transform="translate(250.927734 0)"/>
-     <use xlink:href="#DejaVuSans-64" transform="translate(312.451172 0)"/>
-     <use xlink:href="#DejaVuSans-20" transform="translate(375.927734 0)"/>
-     <use xlink:href="#DejaVuSans-73" transform="translate(407.714844 0)"/>
-     <use xlink:href="#DejaVuSans-74" transform="translate(459.814453 0)"/>
-     <use xlink:href="#DejaVuSans-65" transform="translate(499.023438 0)"/>
-     <use xlink:href="#DejaVuSans-65" transform="translate(560.546875 0)"/>
-     <use xlink:href="#DejaVuSans-72" transform="translate(622.070312 0)"/>
-     <use xlink:href="#DejaVuSans-69" transform="translate(663.183594 0)"/>
-     <use xlink:href="#DejaVuSans-6e" transform="translate(690.966797 0)"/>
-     <use xlink:href="#DejaVuSans-67" transform="translate(754.345703 0)"/>
-    </g>
+     </defs><text transform="translate(632.350469 12.118365)" font-size="11.52" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">执行转角</text>
    </g>
   </g>
   <g id="axes_4">
@@ -3472,9 +3351,7 @@ L 253.577885 223.318365
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_57">
-    <!-- tight_fast: paths -->
-    <g transform="translate(97.055156 217.318365) scale(0.12 -0.12)">
-     <defs>
+    <defs>
       <path id="DejaVuSans-5f" d="M 3263 -1063 
 L 3263 -1509 
 L -63 -1509 
@@ -3482,25 +3359,7 @@ L -63 -1063
 L 3263 -1063 
 z
 " transform="scale(0.015625)"/>
-     </defs>
-     <use xlink:href="#DejaVuSans-74"/>
-     <use xlink:href="#DejaVuSans-69" transform="translate(39.208984 0)"/>
-     <use xlink:href="#DejaVuSans-67" transform="translate(66.992188 0)"/>
-     <use xlink:href="#DejaVuSans-68" transform="translate(130.46875 0)"/>
-     <use xlink:href="#DejaVuSans-74" transform="translate(193.847656 0)"/>
-     <use xlink:href="#DejaVuSans-5f" transform="translate(233.056641 0)"/>
-     <use xlink:href="#DejaVuSans-66" transform="translate(283.056641 0)"/>
-     <use xlink:href="#DejaVuSans-61" transform="translate(318.261719 0)"/>
-     <use xlink:href="#DejaVuSans-73" transform="translate(379.541016 0)"/>
-     <use xlink:href="#DejaVuSans-74" transform="translate(431.640625 0)"/>
-     <use xlink:href="#DejaVuSans-3a" transform="translate(470.849609 0)"/>
-     <use xlink:href="#DejaVuSans-20" transform="translate(504.541016 0)"/>
-     <use xlink:href="#DejaVuSans-70" transform="translate(536.328125 0)"/>
-     <use xlink:href="#DejaVuSans-61" transform="translate(599.804688 0)"/>
-     <use xlink:href="#DejaVuSans-74" transform="translate(661.083984 0)"/>
-     <use xlink:href="#DejaVuSans-68" transform="translate(700.292969 0)"/>
-     <use xlink:href="#DejaVuSans-73" transform="translate(763.671875 0)"/>
-    </g>
+     </defs><text transform="translate(97.055156 217.318365)" font-size="11.52" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">高速急弯轨迹</text>
    </g>
   </g>
   <g id="axes_5">
@@ -3607,17 +3466,7 @@ L 516.279256 223.318365
      </g>
     </g>
     <g id="text_63">
-     <!-- Time (s) -->
-     <g transform="translate(398.151563 405.320073) scale(0.1 -0.1)">
-      <use xlink:href="#DejaVuSans-54"/>
-      <use xlink:href="#DejaVuSans-69" transform="translate(57.958984 0)"/>
-      <use xlink:href="#DejaVuSans-6d" transform="translate(85.742188 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(183.154297 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(244.677734 0)"/>
-      <use xlink:href="#DejaVuSans-28" transform="translate(276.464844 0)"/>
-      <use xlink:href="#DejaVuSans-73" transform="translate(315.478516 0)"/>
-      <use xlink:href="#DejaVuSans-29" transform="translate(367.578125 0)"/>
-     </g>
+     <text transform="translate(398.151563 405.320073)" font-size="9.60" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">时间 (s)</text>
     </g>
    </g>
    <g id="matplotlib.axis_10">
@@ -3704,25 +3553,7 @@ L 526.059135 245.096999
      </g>
     </g>
     <g id="text_68">
-     <!-- Signed error (m) -->
-     <g transform="translate(273.539303 341.390312) rotate(-90) scale(0.1 -0.1)">
-      <use xlink:href="#DejaVuSans-53"/>
-      <use xlink:href="#DejaVuSans-69" transform="translate(63.476562 0)"/>
-      <use xlink:href="#DejaVuSans-67" transform="translate(91.259766 0)"/>
-      <use xlink:href="#DejaVuSans-6e" transform="translate(154.736328 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(218.115234 0)"/>
-      <use xlink:href="#DejaVuSans-64" transform="translate(279.638672 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(343.115234 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(374.902344 0)"/>
-      <use xlink:href="#DejaVuSans-72" transform="translate(436.425781 0)"/>
-      <use xlink:href="#DejaVuSans-72" transform="translate(475.789062 0)"/>
-      <use xlink:href="#DejaVuSans-6f" transform="translate(514.652344 0)"/>
-      <use xlink:href="#DejaVuSans-72" transform="translate(575.833984 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(616.947266 0)"/>
-      <use xlink:href="#DejaVuSans-28" transform="translate(648.734375 0)"/>
-      <use xlink:href="#DejaVuSans-6d" transform="translate(687.748047 0)"/>
-      <use xlink:href="#DejaVuSans-29" transform="translate(785.160156 0)"/>
-     </g>
+     <text transform="translate(273.539303 341.390312) rotate(-90)" font-size="9.60" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">有符号误差 (m)</text>
     </g>
    </g>
    <g id="line2d_118">
@@ -4252,24 +4083,7 @@ L 526.059135 223.318365
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_69">
-    <!-- Rear axle error -->
-    <g transform="translate(373.822656 217.318365) scale(0.12 -0.12)">
-     <use xlink:href="#DejaVuSans-52"/>
-     <use xlink:href="#DejaVuSans-65" transform="translate(64.982422 0)"/>
-     <use xlink:href="#DejaVuSans-61" transform="translate(126.505859 0)"/>
-     <use xlink:href="#DejaVuSans-72" transform="translate(187.785156 0)"/>
-     <use xlink:href="#DejaVuSans-20" transform="translate(228.898438 0)"/>
-     <use xlink:href="#DejaVuSans-61" transform="translate(260.685547 0)"/>
-     <use xlink:href="#DejaVuSans-78" transform="translate(321.964844 0)"/>
-     <use xlink:href="#DejaVuSans-6c" transform="translate(381.144531 0)"/>
-     <use xlink:href="#DejaVuSans-65" transform="translate(408.927734 0)"/>
-     <use xlink:href="#DejaVuSans-20" transform="translate(470.451172 0)"/>
-     <use xlink:href="#DejaVuSans-65" transform="translate(502.238281 0)"/>
-     <use xlink:href="#DejaVuSans-72" transform="translate(563.761719 0)"/>
-     <use xlink:href="#DejaVuSans-72" transform="translate(603.125 0)"/>
-     <use xlink:href="#DejaVuSans-6f" transform="translate(641.988281 0)"/>
-     <use xlink:href="#DejaVuSans-72" transform="translate(703.169922 0)"/>
-    </g>
+    <text transform="translate(373.822656 217.318365)" font-size="11.52" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">后轴误差</text>
    </g>
   </g>
   <g id="axes_6">
@@ -4376,17 +4190,7 @@ L 779.219881 223.318365
      </g>
     </g>
     <g id="text_75">
-     <!-- Time (s) -->
-     <g transform="translate(661.092187 405.320073) scale(0.1 -0.1)">
-      <use xlink:href="#DejaVuSans-54"/>
-      <use xlink:href="#DejaVuSans-69" transform="translate(57.958984 0)"/>
-      <use xlink:href="#DejaVuSans-6d" transform="translate(85.742188 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(183.154297 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(244.677734 0)"/>
-      <use xlink:href="#DejaVuSans-28" transform="translate(276.464844 0)"/>
-      <use xlink:href="#DejaVuSans-73" transform="translate(315.478516 0)"/>
-      <use xlink:href="#DejaVuSans-29" transform="translate(367.578125 0)"/>
-     </g>
+     <text transform="translate(661.092187 405.320073)" font-size="9.60" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">时间 (s)</text>
     </g>
    </g>
    <g id="matplotlib.axis_12">
@@ -4487,23 +4291,7 @@ L 788.99976 248.421629
      </g>
     </g>
     <g id="text_81">
-     <!-- Steering (deg) -->
-     <g transform="translate(539.658053 336.171562) rotate(-90) scale(0.1 -0.1)">
-      <use xlink:href="#DejaVuSans-53"/>
-      <use xlink:href="#DejaVuSans-74" transform="translate(63.476562 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(102.685547 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(164.208984 0)"/>
-      <use xlink:href="#DejaVuSans-72" transform="translate(225.732422 0)"/>
-      <use xlink:href="#DejaVuSans-69" transform="translate(266.845703 0)"/>
-      <use xlink:href="#DejaVuSans-6e" transform="translate(294.628906 0)"/>
-      <use xlink:href="#DejaVuSans-67" transform="translate(358.007812 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(421.484375 0)"/>
-      <use xlink:href="#DejaVuSans-28" transform="translate(453.271484 0)"/>
-      <use xlink:href="#DejaVuSans-64" transform="translate(492.285156 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(555.761719 0)"/>
-      <use xlink:href="#DejaVuSans-67" transform="translate(617.285156 0)"/>
-      <use xlink:href="#DejaVuSans-29" transform="translate(680.761719 0)"/>
-     </g>
+     <text transform="translate(539.658053 336.171562) rotate(-90)" font-size="9.60" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">转角 (°)</text>
     </g>
    </g>
    <g id="line2d_140">
@@ -4873,25 +4661,7 @@ L 788.99976 223.318365
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_82">
-    <!-- Applied steering -->
-    <g transform="translate(632.350469 217.318365) scale(0.12 -0.12)">
-     <use xlink:href="#DejaVuSans-41"/>
-     <use xlink:href="#DejaVuSans-70" transform="translate(68.408203 0)"/>
-     <use xlink:href="#DejaVuSans-70" transform="translate(131.884766 0)"/>
-     <use xlink:href="#DejaVuSans-6c" transform="translate(195.361328 0)"/>
-     <use xlink:href="#DejaVuSans-69" transform="translate(223.144531 0)"/>
-     <use xlink:href="#DejaVuSans-65" transform="translate(250.927734 0)"/>
-     <use xlink:href="#DejaVuSans-64" transform="translate(312.451172 0)"/>
-     <use xlink:href="#DejaVuSans-20" transform="translate(375.927734 0)"/>
-     <use xlink:href="#DejaVuSans-73" transform="translate(407.714844 0)"/>
-     <use xlink:href="#DejaVuSans-74" transform="translate(459.814453 0)"/>
-     <use xlink:href="#DejaVuSans-65" transform="translate(499.023438 0)"/>
-     <use xlink:href="#DejaVuSans-65" transform="translate(560.546875 0)"/>
-     <use xlink:href="#DejaVuSans-72" transform="translate(622.070312 0)"/>
-     <use xlink:href="#DejaVuSans-69" transform="translate(663.183594 0)"/>
-     <use xlink:href="#DejaVuSans-6e" transform="translate(690.966797 0)"/>
-     <use xlink:href="#DejaVuSans-67" transform="translate(754.345703 0)"/>
-    </g>
+    <text transform="translate(632.350469 217.318365)" font-size="11.52" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">执行转角</text>
    </g>
   </g>
  </g>

@@ -1,4 +1,4 @@
-"""Factorial steering experiments with an actuator queue and replayable records."""
+"""对比执行器时延、转向补偿与车速规划，支持回放已记录的轨迹。"""
 
 import csv
 import json
@@ -165,7 +165,7 @@ def replay(out: File) -> None:
     for key, stats in results.items():
         path = out / (key + ".csv")
         if digest(path) != stats.pop("trace_sha256_lf"):
-            raise ValueError(f"trace checksum mismatch: {key}")
+            raise ValueError(f"轨迹摘要不符 {key}")
         with path.open() as f:
             rows = list(csv.reader(f))[1:]
         new = summarize(rows, np.linspace(8, 72, 641))
@@ -175,7 +175,7 @@ def replay(out: File) -> None:
                     raise ValueError(key)
             else:
                 np.testing.assert_allclose(value, new[field], rtol=1e-9, atol=1e-9)
-    print("Verified", len(results), "traces")
+    print("已核实轨迹数", len(results))
 
 
 if __name__ == "__main__":
