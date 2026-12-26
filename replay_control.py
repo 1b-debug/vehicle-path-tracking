@@ -122,13 +122,34 @@ def scores(folder, plan, digest, pooled=None):
                     yield row
 
 
+def match_rows(actual, saved):
+    """Match independent traversals by identity, rejecting duplicate and missing trials."""
+
+    def identity(row):
+        return tuple(str(row[k]) for k in ("seed", "kind", "scene", "method"))
+
+    index = {}
+    for row in saved:
+        key = identity(row)
+        if key in index:
+            raise ValueError(("汇总记录重复", key))
+        index[key] = row
+    for row in actual:
+        key = identity(row)
+        if key not in index:
+            raise ValueError(("汇总记录缺失或原始记录重复", key))
+        yield row, index.pop(key)
+    if index:
+        raise ValueError(("原始记录缺失", next(iter(index))))
+
+
 def validate_frames(folder, plan, digest):
     import numpy as np
 
     pooled = defaultdict(list)
     with (RELEASE / "scores.csv").open(encoding="utf8", newline="") as stream:
-        for row, saved in zip(
-            scores(folder, plan, digest, pooled), csv.DictReader(stream), strict=True
+        for row, saved in match_rows(
+            scores(folder, plan, digest, pooled), csv.DictReader(stream)
         ):
             if row.keys() != {k for k, v in saved.items() if v != ""}:
                 raise ValueError("列名不符")

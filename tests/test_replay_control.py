@@ -5,6 +5,24 @@ import pytest
 import replay_control as replay
 
 
+def test_matching_independent_orders():
+    rows = [
+        dict(seed=5101, kind=m, scene=s, method="mpc")
+        for m in ("car", "diff")
+        for s in ("nominal", "gust")
+    ]
+    saved = [dict(rows[i], seed="5101", offset=i) for i in (0, 2, 1, 3)]
+    assert [r["offset"] for _, r in replay.match_rows(rows, saved)] == [0, 1, 2, 3]
+    for original, table in [
+        (rows, saved[1:]),
+        (rows[1:], saved),
+        (rows, saved + saved),
+        (rows + rows, saved),
+    ]:
+        with pytest.raises(ValueError):
+            list(replay.match_rows(original, table))
+
+
 def example():
     stats, rows = {}, []
     for kind, threshold in (("car", 0.02), ("diff", 0.005)):
