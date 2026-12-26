@@ -1,0 +1,20 @@
+{
+  "car": {
+    "eligible": true,
+    "practical": true,
+    "interval": true,
+    "completion": true,
+    "constraints": true,
+    "deadline": true,
+    "speed": true
+  },
+  "diff": {
+    "eligible": true,
+    "practical": true,
+    "interval": true,
+    "completion": true,
+    "constraints": true,
+    "deadline": true,
+    "speed": true
+  }
+}
