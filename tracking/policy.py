@@ -2,7 +2,7 @@
 
 from dataclasses import dataclass
 from functools import lru_cache
-from math import atan2, sin, cos, isfinite
+from math import atan2, sin, cos, isfinite, tan, atan
 from time import perf_counter
 
 import numpy as np
@@ -12,6 +12,7 @@ from scipy import sparse
 from .models import Model, constraints, jacobian, project, step, wrap
 
 METHODS = ("pursuit", "lqr", "mpc", "nmpc", "observer", "blind", "blind_obs", "raw_obs")
+ADAPTIVE = ("adaptive", "gain_only", "position_only", "blind_adaptive")
 
 
 @dataclass(frozen=True)
@@ -52,8 +53,18 @@ def difference(x, y):
     return d
 
 
-def advance(m, x, a, dt, bias):
-    q = step(m, x, a, dt) + dt * bias
+def equivalent(m, a, gain):
+    """Prediction-only change of turn response. Input limits stay in command units."""
+    if gain == 1.0:
+        return a, 1.0
+    if m.kind == "diff":
+        return (a[0], gain * a[1]), gain
+    t = tan(a[1])
+    return (a[0], atan(gain * t)), gain * (1 + t * t) / (1 + (gain * t) ** 2)
+
+
+def advance(m, x, a, dt, bias, gain=1.0):
+    q = step(m, x, equivalent(m, a, gain)[0], dt) + dt * bias
     q[2] = wrap(q[2])
     return q
 
@@ -126,7 +137,7 @@ def domain(cfg, previous, feed):
     return mat, lo, hi
 
 
-def quadratic(cfg, x, path, feed, base, bias):
+def quadratic(cfg, x, path, feed, base, bias, gain=1.0):
     """Condense first-order trajectory sensitivities into absolute input variables."""
     q, r = weights(cfg)
     n = len(feed)
@@ -135,10 +146,12 @@ def quadratic(cfg, x, path, feed, base, bias):
     sensitivity = np.zeros((3, 2 * n))
     z = base.ravel()
     for i, u in enumerate(base):
-        a, b = jacobian(cfg.model, x, u, cfg.dt)
+        mapped, scale = equivalent(cfg.model, u, gain)
+        a, b = jacobian(cfg.model, x, mapped, cfg.dt)
+        b[:, 1] *= scale
         sensitivity = a @ sensitivity
         sensitivity[:, 2 * i : 2 * i + 2] = b
-        x = advance(cfg.model, x, u, cfg.dt, bias)
+        x = advance(cfg.model, x, u, cfg.dt, bias, gain)
         e = difference(x, path[i + 1])
         w = state_cost(q, path[i + 1, 2]) * (4 if i == n - 1 else 1)
         s = sensitivity.T @ w
@@ -182,12 +195,13 @@ def optimize(h, g, bounds, remaining):
 
 class Policy:
     def __init__(self, cfg, method):
-        if method not in METHODS:
+        if method not in METHODS + ADAPTIVE:
             raise ValueError("unknown policy")
         self.cfg = cfg
         self.method = method
         self.last_state = None
         self.bias = np.zeros(3)
+        self.gain = 1.0
 
     def decide(self, state, previous, pending, path, feed, deadline=None):
         """previous was executed over the preceding interval. pending is oldest first."""
@@ -238,11 +252,30 @@ class Policy:
                 self.bias += cfg.smoothing * (
                     np.clip(residual, -caps, caps) - self.bias
                 )
+        if self.last_state is not None and method in ADAPTIVE:
+            nominal = (
+                previous[1]
+                if m.kind == "diff"
+                else previous[0] * tan(previous[1]) / m.length
+            )
+            if method != "position_only" and abs(nominal) > 0.02:
+                measured = wrap(x[2] - self.last_state[2]) / dt
+                self.gain += cfg.smoothing * (
+                    np.clip(measured / nominal, 0.7, 1.4) - self.gain
+                )
+            if method != "gain_only":
+                predicted = step(
+                    m, self.last_state, equivalent(m, previous, self.gain)[0], dt
+                )
+                drift = (x[:2] - predicted[:2]) / dt
+                self.bias[:2] += cfg.smoothing * (
+                    np.clip(drift, -0.2 * m.vmax, 0.2 * m.vmax) - self.bias[:2]
+                )
         self.last_state = x.copy()
         offset = 0
-        if method not in ("blind", "blind_obs"):
+        if method not in ("blind", "blind_obs", "blind_adaptive"):
             for a in pending:
-                x = advance(m, x, a, dt, self.bias)
+                x = advance(m, x, a, dt, self.bias, self.gain)
             offset = len(pending)
         path, feed = path[offset : offset + n + 1], feed[offset : offset + n]
         status = "ok"
@@ -257,7 +290,7 @@ class Policy:
                 bounds = domain(cfg, anchor, feed)
                 base = feed
                 for _ in range(3 if method == "nmpc" else 1):
-                    h, g = quadratic(cfg, x, path, feed, base, self.bias)
+                    h, g = quadratic(cfg, x, path, feed, base, self.bias, self.gain)
                     before = perf_counter()
                     try:
                         base, it = optimize(h, g, bounds, budget - (before - start))

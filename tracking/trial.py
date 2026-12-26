@@ -23,6 +23,7 @@ CASES = (
     "pulse",
 )
 FIELDS = "i x y yaw rx ry ryaw cross heading along v u rv ru sent_v sent_u left right dx dy dh est_x est_y est_h solver_ms cycle_ms iterations projected fallback late saturation violation".split()
+FIELDS += ["turn_gain", "rate_limit", "request_violation"]
 
 
 @dataclass(frozen=True)
@@ -121,11 +122,13 @@ def track(problem, method, timeout=45.0):
         begin = perf_counter()
         end = i + delay + cfg.horizon
         cmd = controller.decide(state, prev, pending, path[i : end + 1], feed[i:end])
+        anchor = pending[-1] if pending else prev
         pending.append(cmd.action)
         applied = pending.pop(0)
         cycle = perf_counter() - begin
         c, b = constraints(m, prev, cfg.dt)
         slacks = b - c @ applied
+        cr, br = constraints(m, anchor, cfg.dt)
         wheels = wheel_speeds(m, applied) if m.kind == "diff" else [0.0, 0.0]
         nxt = plant(cfg, state, applied, problem.length_ratio, d)
         ref = path[i + 1]
@@ -155,6 +158,9 @@ def track(problem, method, timeout=45.0):
                 int(cycle > cfg.dt),
                 int(min(slacks[: len(b) // 2]) < 1e-6),
                 max(0.0, -min(slacks)),
+                controller.gain,
+                int(min(slacks[len(b) // 2 :]) < 1e-6),
+                max(0.0, max(cr @ cmd.action - br)),
             ]
         )
         status.append(cmd.status)
@@ -180,6 +186,8 @@ def summary(cfg, data):
     for key in ("fallback", "late", "projected", "saturation"):
         result[key] = int(col[key].sum())
     result["violation"] = float(col["violation"].max())
+    result["request_violation"] = float(col["request_violation"].max())
+    result["rate_limit"] = int(col["rate_limit"].sum())
     result["steps"] = len(data)
     result["distance"] = float(col["v"].sum() * cfg.dt)
     result["terminal"] = float(np.hypot(col["cross"][-1], col["along"][-1]))

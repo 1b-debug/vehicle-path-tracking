@@ -51,10 +51,13 @@ def test_no_clairvoyance():
     np.testing.assert_equal(a[:6, 14:16], b[:6, 14:16])
     # Identical active constraints can mask a change in innovation.
     est = FIELDS.index("est_x")
-    np.testing.assert_equal(a[:6, est:est+3], b[:6, est:est+3])
-    np.testing.assert_allclose(b[6, est:est+3]-a[6, est:est+3],
-                               p.cfg.smoothing*(d[5]-p.disturbances[5]), atol=1e-10)
-    assert not np.allclose(a[6:,14:16], b[6:,14:16])
+    np.testing.assert_equal(a[:6, est : est + 3], b[:6, est : est + 3])
+    np.testing.assert_allclose(
+        b[6, est : est + 3] - a[6, est : est + 3],
+        p.cfg.smoothing * (d[5] - p.disturbances[5]),
+        atol=1e-10,
+    )
+    assert not np.allclose(a[6:, 14:16], b[6:, 14:16])
 
 
 def test_full_state_linear_disturbance_reconstruction():
