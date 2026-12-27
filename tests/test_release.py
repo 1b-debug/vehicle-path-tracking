@@ -61,4 +61,24 @@ def test_readme_tables_and_links():
             expected += [round(100 * r["steer_saturation_fraction"], 1) for r in pair]
             expected += [round(v, 3) for v in pair[1]["command_ms_p50_p95"]]
             assert actual == expected
-    assert len(commands[0]) == 14 and "python verify_robust.py" in commands[0]
+    # Check the current quick start and every historical command in reading order.
+    install = "python -m pip install -r requirements-control.txt"
+    assert commands[0] == [
+        install,
+        "python -m tracking.batch demo --mini --seed 304 --family chirp",
+        "python replay_control.py",
+        install,
+        "python verify_robust.py",
+        "python robust.py results/reproduction-v2",
+        install,
+        "python verify_control.py",
+        "python -m ruff check .",
+        "python -m pytest -q",
+        "python compare_control.py results/quick --quick",
+        "python compare_control.py results/reproduction",
+        "python -m unittest discover -s tests -v",
+        "python run_speed_plan.py",
+        "python run_matrix.py",
+        "python simulate.py --steps 25 --output results/smoke",
+        "python simulate.py",
+    ]
