@@ -1,0 +1,39 @@
+\section{复现与文献}
+\kicker{最短核验路径}
+使用发布版 v1.2.0，Python 3.11 与独立环境。在仓库根目录依次执行
+\begin{verbatim}
+python -m pip install -r requirements-control.txt
+python -m pytest -q
+python replay_control.py
+\end{verbatim}
+最后一项复核方案摘要、640 个输入索引与轨迹配对、126 组统计和两项判定。逐帧复核时把发布附件 control-traces.zip 解压到空目录 traces，再运行
+\begin{verbatim}
+python replay_control.py --raw traces
+\end{verbatim}
+重新计算可先运行一个编号，再沿用同一输出目录。预留 2 GiB 空间，使用单线程 CPU，运行耗时与求解器状态可能因系统负载而变。原记录与复算结果分开保存。
+\begin{verbatim}
+python replay_control.py --simulate rerun --seed 5101
+python replay_control.py --simulate rerun
+\end{verbatim}
+\captionline{源码与记录 \quad \source{https://github.com/1b-debug/vehicle-path-tracking/releases/tag/v1.2.0}{发布材料} \quad
+\source{https://github.com/1b-debug/vehicle-path-tracking/tree/v1.2.0/results/control-v2}{方案和全表} \quad
+\source{https://1b-debug.github.io/control/}{开发轨迹交互回放}}
+\subsection{参考文献}
+\begingroup\small\raggedright
+[1] Hoffmann G. M., Tomlin C. J., Montemerlo M., Thrun S. (2007).
+\source{https://doi.org/10.1109/ACC.2007.4282788}{Autonomous Automobile Trajectory Tracking for Off-Road Driving: Controller Design, Experimental Validation and Racing}. 式 (1), (2), (5), (7).\par
+[2] De Luca A., Oriolo G., Vendittelli M. (2001).
+\source{https://doi.org/10.1007/3-540-45000-9_8}{Control of Wheeled Mobile Robots: An Experimental Overview}. 第 5.2、5.3、5.5 节。\par
+[3] Sun Z., Dai L., Liu K., Xia Y., Johansson K. H. (2018).
+\source{https://doi.org/10.1016/j.automatica.2017.12.048}{Robust MPC for tracking constrained unicycle robots with additive disturbances}. Automatica 90, 172--184.\par
+[4] Tatjewski P. (2014).
+\source{https://doi.org/10.2478/amcs-2014-0023}{Disturbance modeling and state estimation for offset-free predictive control with state-space process models}. 式 (26).\par
+[5] Pannocchia G. (2015).
+\source{https://doi.org/10.1109/ECC.2015.7330597}{Offset-free tracking MPC: A tutorial review and comparison of different formulations}. 式 (15)--(18).\par
+[6] Borenstein J., Feng L. (1996).
+\source{https://doi.org/10.1109/70.544770}{Measurement and Correction of Systematic Odometry Errors in Mobile Robots}.\par
+[7] Censi A., Franchi A., Marchionni L., Oriolo G. (2013).
+\source{https://doi.org/10.1109/TRO.2012.2226380}{Simultaneous Calibration of Odometry and Sensor Parameters for Mobile Robots}.\par
+[8] Stellato B., Banjac G., Goulart P., Bemporad A., Boyd S. (2020).
+\source{https://arxiv.org/abs/1711.08013}{OSQP: An Operator Splitting Solver for Quadratic Programs}. 算法 1 及第 3.4 节。\par
+\endgroup

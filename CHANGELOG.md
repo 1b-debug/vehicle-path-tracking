@@ -1,5 +1,17 @@
 # 版本记录
 
+## v1.2.0 · 受限输入与执行延迟
+
+保留 v1.1.0 和更早版本的原始车辆实验及入口。新增差速底盘、约束与变化率测试、三项文献算例、转向增益和侧扰的联合估计。完整轨迹使用新目录 results/control-v2，计时与失败分母独立统计。
+
+从[发布页](https://github.com/1b-debug/vehicle-path-tracking/releases/tag/v1.2.0)下载 SHA256SUMS 和相应附件。在下载目录执行下列命令可校验该目录中已下载的清单内文件，输出每个文件的校验结果。只在输出均为 True 时继续。
+
+```sh
+python -c "import hashlib,pathlib; P=pathlib.Path; print([(p,hashlib.sha256(P(p).read_bytes()).hexdigest()==h) for h,p in map(str.split,P('SHA256SUMS').read_text().splitlines()) if P(p).is_file()])"
+```
+
+原始轨迹包 control-traces.zip 包含 5,040 份 NPZ 和逐文件校验和。两段无声中文视频使用正式记录和独立开发记录。按[复算说明](docs/reproduction.md)重建统计量。原许可不变。
+
 ## v1.1.0 · 车辆路径跟踪
 
 基线为 v1.0.0，提交 `ce694f03db3769e6601bac426ca8e96309b61b7b`。

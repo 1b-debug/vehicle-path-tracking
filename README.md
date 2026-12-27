@@ -1,8 +1,30 @@
-# 车辆路径跟踪仿真
+# 车辆与差速底盘的轨迹跟踪
 
 [版本记录与附件校验](CHANGELOG.md)
 
-## 六种控制器在扰动下的表现
+## 转向模型有偏差时，怎样降低跟踪误差？
+
+在长度偏差、侧向扰动和已知延迟同时存在的运动学仿真中，联合估计转向增益与平移扰动，相比名义 MPC，车辆和差速底盘的平均横向 RMSE 分别降低 **126.5 毫米和 34.5 毫米**。两种底盘各有 40 条未参与调参的轨迹。等速复算时仍有改善，控制动作也更频繁。
+
+**转向需求超限时，车辆的平均误差反而增加了 243.9 毫米。** 在编号 5114 的扫频转弯里，自适应方案有 64 拍触及输入上限，横向 RMSE 达到 7.33 米。这个反例说明了几何参数补偿的局限。测试使用理想位姿和已知指令队列，不能推断实车表现。
+
+[交互回放与两段视频](https://1b-debug.github.io/control/) · [中文研究稿](docs/study/study.pdf) · [研究摘要](docs/study/study.md) · [方法推导](docs/prediction.md) · [文献复核](docs/replication.md)
+
+在 Python 3.11 独立环境中，从本仓根目录运行以下命令。第一条仿真生成五份车辆记录，第二条核对 126 组、5,040 条正式轨迹的统计表。
+
+```sh
+python -m pip install -r requirements-control.txt
+python -m tracking.batch demo --mini --seed 304 --family chirp
+python replay_control.py
+```
+
+[冻结方案与全部记录](results/control-v2/) · [逐帧核验和完整复算](docs/reproduction.md) · [原始数据下载](https://github.com/1b-debug/vehicle-path-tracking/releases/tag/v1.2.0)
+
+## 早期车辆实验
+
+以下结果使用旧版正弦路线、不同的误差定义和求解器，不能与本次轨迹直接合并。[排序变化的追加试验](docs/delay.md)分别检验了十步求解近似和排队输入推演。
+
+### 六种控制器在扰动下的表现
 
 在相同正弦路线的 72 次仿真中，实际轴距增加 15% 时，线性 MPC 和 NMPC 的平均后轴横向 RMSE 分别为 **0.147 m 和 0.125 m**。加入 200 ms 执行延迟后，结果变为 **0.240 m 和 0.267 m**。此时 Pure Pursuit 的误差更小，只有 0.117 m。三个种子只改变初值和侧扰方向，不能据此判断实际道路表现。
 
